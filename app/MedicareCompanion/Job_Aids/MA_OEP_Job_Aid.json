@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "MA OEP Job Aid",
+    "description": "Reference card for the Medicare Advantage Open Enrollment Period (MA OEP). Each field summarizes one aspect of MA OEP eligibility and use: who qualifies, who does not, options, timing, how to verify in MARx / the MA Contract Directory, effective date, attestation, and worked examples. Use alongside the MA OEP Decision Tree for step-by-step eligibility determination.",
+    "election_period": "MA OEP",
+    "tier": "2",
+    "election_code": "M",
+    "attestation_code": "OEP"
+  },
+  "job_aid": {
+    "tier": "2",
+    "election_code": "M",
+    "attestation_code": "OEP",
+    "who_is_eligible": "• Members currently enrolled on an MA or MAPD plan • Newly entitled Medicare beneficiaries who are enrolled on an MA or MAPD plan during their IEP/ICEP*",
+    "who_is_not_eligible": "Members currently enrolled on Original Medicare or a cost plan. Also, members who do not have both Parts A & B.",
+    "options": "Member may only add or switch to: • MA only • MA-PD • Original Medicare with or without Part D (DER from KP)",
+    "when_eligible": "• New Entitlements*: Within 3 months of the effective date for the new entitlement(s) to Part A, Part B, or both Parts A & B • Old Entitlements*: Only 01/01 – 03/31",
+    "how_to_verify_eligibility": "• Check member’s current plan in MARx. If “H” plan, verify plan type using MA Contract Directory • Check member’s Election Type Code Usage in MARx",
+    "effective_date": "1st of the month following receipt date",
+    "ef_attestation": "Yes",
+    "example": "Member is already entitled to Part A and becomes eligible for Part B on 08/01 • MA OEP time frame is 08/01 – 10/31",
+    "notes": "• Can only be used once per year. oException*: Can be used multiple times in the current calendar month (CCM) so long you are using it before the effective date of the other pending enrollment or disenrollment. • Can be used for group members requesting a routine effective date.",
+    "iep_icep_used_on_current_plan": "New Entitlements: Existing KP Contract Example: If newly entitled member is currently enrolled on a KP contract, verify if IEP/ICEP was used to enroll member on the plan by using the Find tab. • Find tab > MBI hyperlink > Enrollment tab > Contract hyperlink IEP/ICEP was not used to enroll member on their current plan, therefore the member is not eligible to use MA OEP. New Entitlements: NON-KP Contract Example: If newly entitled member is currently enrolled on a NON KP contract, verify if IEP/ICEP was used to enroll member on the plan by using the Eligibility tab. • Compare the entitlement dates to the current plan’s start date Part A and D entitlements started 9/1/17, so IEP/ICEP could not have been used to enroll on current plan effective 5/1/18. Therefore, the member is not eligible to use MA OEP.",
+    "eligibility_examples": "New Entitlements Example: Part A: 01/01/2026Part B: 09/01/2026Part D: 09/01/2026DOB: 01/02/1961Receipt Date: 11/29/2026Requested Effective Date: 12/01/2026Requested Product: MAPDNotes: Part D is enrolled as of 09/01/2026 per MARx. Member is currently enrolled on an MA-PD product. Old Entitlements Example: Part A: 04/01/2014Part B: 04/01/2014Part D: 04/01/2014DOB: 04/12/1949Receipt Date: 01/22/2026Requested Effective Date: 02/01/2026Requested Product: MA-OnlyNotes: Member is currently enrolled on MAPD product per MARx. CCM Exception Example: MA OEP can only be used once per year. • Exception: Can be used multiple times in the current calendar month (CCM) so long you are using it before the effective date of the other pending enrollment or disenrollment. Receipt Date: 01/15/2026Requested Effective date: 02/01/2026Notes: MARx indicates MA OEP was used to Disenroll (D) member effective 01/31/2026. Election Type Code Usage Election Type Code Election Type DescriptionEnroll/Disenroll Last Used Date M MA-OEP D 01/31/2026MA OEP can be used to enroll for 02/01/2026."
+  }
+}

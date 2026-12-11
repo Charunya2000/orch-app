@@ -1,0 +1,80 @@
+node_id,node_type,label,question,notes
+1,Decision,Evaluate Tier 1. ,"Is the member eligible for a Tier 1 Election 
+Period?","For more information, 
+review Tier 1 Election 
+Periods ICEP, IEP for 
+Part D, and 2nd IEP for 
+Part D in Searchlight."
+2,Decision,Check the Receipt Date.,"Does the receipt date fall between 
+January 1 � March 31?
+",
+3,Decision,Check current plan in MARx.,"Does MARx show the member is currently 
+enrolled on a contract?",
+4,Decision,"Does the member have both A and B 
+entitlements?","Does the member have both A and B 
+entitlements?",
+5,Decision,Check the Receipt Date.,"Was the enrollment form received within 3 
+months since member gained entitlements 
+to Part A or Part B?
+(3 months begins at the start of entitlements)","Example: Barabara received Part B entitlements 9/1 and used IEP to enroll in an MA plan that month. Now, she'd like to enroll in a different MA plan and submitted an EF received on 11/29. Barbara might qualify for MA OEP because the EF was received within 2 months of gaining entitlements. (Eligibility timeframe sept - Nov, receipt date of 11/29, effective date of 12/1)"
+6,Decision,Check current plan in MARx.,"Is the member currently enrolled on 
+a KP contract?",
+7,Decision,Check current plan in MARx.,"Was IEP/ICEP used to enroll member in 
+the current plan?",Find tab > MBI hyperlink > Enrollment tab > contract hyperlink
+8,Decision,Check current plan in MARx.,"Could IEP/ICEP have been used to enroll 
+member in the current plan?","On the eligibility tab, compare the newest entitlement start date to the current plan's start date. In this example, we can assume the previous plan used IEP to enroll the member. (the image shows three tables. 1. a table titled Enrollment Information for 07/10/2023 and data Contract: H0543, PBP: 193, Plan Type Code & Description: 02 - HMOPOS, Start: 06/01/2023, End: null, Drug Plan: Y. Table 2. is titled Entitlement information with two rows. First row: Part: A, Start: 05/01/2023, End: null, Option: E, second row: Part: B, Start: 05/01/2023, End: null, Option: Y. Third table is titled Eligibility Information with one row that says Part: D, Start: 05/01/2023, End: null."
+9,Decision,Check current plan in MARx.,"Reference the MA Contract Directory 
+published in the Training Hub. 
+Is the member�s current plan highlighted in 
+green?","If the plan is highlighted in RED or is not listed, choose ""No."""
+10,Decision,"Check Election Type Code Usage 
+in MARx.","Has MA OEP been used within the current 
+calendar year?",Look at the bottom of the MARx Eligibility Screen to find the Election Type Code Usage section. (a screenshot example says Election Type Code Usage: There is no MA-OEP and QTR LIS SEP information for the beneficiary)
+11,Decision,"Check Election Type Code Usage 
+in MARx.","Has MA OEP been used within the current 
+calendar month?
+(If MA OEP has been used within the current calendar month 
+based on receipt date of Enrollment Form, answer YES)
+",MA OEP can be used multiple times in the current calendar month so long as you are using it before the effective date of a pending enrollment or disenrollment.
+12,Decision,Evaluate Effective Date.,"Will the member receive a Routine 
+Effective Date?",
+13,Outcome,"Member is not eligible
+for MA OEP",,"Use Tier 1
+instead of MA OEP"
+14,,"Member is not eligible
+for MA OEP",,"Member must be within one of the 
+MA OEP Election Period Timelines.
+Member must be enrolled in parts A & B to 
+use MA OEP for a new entitlement. 
+Find another valid SEP."
+15,,"Member is not eligible
+for MA OEP",,"Member must be within one of the 
+MA OEP Election Period Timelines. 
+Find another valid SEP."
+16,,"Member is not eligible
+for MA OEP",,"Member is not eligible for MA OEP. 
+Find another SEP that is valid."
+17,,"Member is not eligible
+for MA OEP",,"Member is not enrolled on an 
+eligible Medicare Advantage Plan.
+Find another SEP that is valid."
+18,,"Member is not eligible
+for MA OEP",,"Members can only use MA OEP to enroll on 
+Medicare Advantage plans 
+or Original Medicare with or without Part D.
+Find another SEP that is valid."
+19,,"Member is not eligible
+for MA OEP",,"Member cannot use MA OEP again this year. 
+Find another SEP that is valid."
+20,,"Member is not eligible
+for MA OEP",,"MA OEP can only be used with a
+routine effective date. 
+Consider Group SEP 
+or Permanent Move.
+If Tier 3 is not available, 
+and member requested 01/01, consider AEP."
+21,,"Member is eligible
+to use MA OEP 
+to enroll on an MA-Only or MAPD Plan.",,"Member is eligible
+to use MA OEP 
+to enroll on an MA-Only or MAPD Plan."

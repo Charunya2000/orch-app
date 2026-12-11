@@ -1,0 +1,495 @@
+# requirements3.txt — LangGraph CVE-2026-28277 safe upgrade
+# Generated: 2026-03-09
+# Combines existing requirements.txt with upgraded langchain/langgraph ecosystem
+
+aiohappyeyeballs==2.6.1
+    # via aiohttp
+aiohttp==3.13.3
+    # via
+    #   -r requirements.in
+    #   langchain
+aiosignal==1.4.0
+    # via aiohttp
+annotated-types==0.7.0
+    # via pydantic
+anyio==4.8.0
+    # via
+    #   httpx
+    #   mcp
+    #   openai
+    #   sse-starlette
+    #   starlette
+attrs==24.3.0
+    # via
+    #   aiohttp
+    #   jsonschema
+    #   referencing
+azure-ai-formrecognizer==3.3.3
+    # via -r requirements.in
+azure-common==1.1.28
+    # via
+    #   azure-ai-formrecognizer
+    #   azure-search-documents
+azure-core==1.38.0
+    # via
+    #   azure-ai-formrecognizer
+    #   azure-search-documents
+    #   azure-storage-blob
+    #   msrest
+    # CVE-2026-21226 fixed in 1.38.0
+azure-search-documents==11.5.2
+    # via -r requirements.in
+azure-storage-blob==12.24.0
+    # via -r requirements.in
+bcrypt==4.2.1
+    # via -r requirements.in
+blinker==1.9.0
+    # via flask
+beautifulsoup4==4.14.3
+certifi==2024.12.14
+    # via
+    #   -r requirements.in
+    #   httpcore
+    #   httpx
+    #   msrest
+    #   requests
+cffi==2.0.0
+    # via cryptography
+    # Updated: cryptography 46.0.5 requires cffi>=2.0.0
+charset-normalizer==3.4.1
+    # via
+    #   pdfminer-six
+    #   requests
+click==8.1.8
+    # via
+    #   flask
+    #   uvicorn
+cryptography==46.0.5
+    # via
+    #   -r requirements.in
+    #   azure-storage-blob
+    #   pdfminer-six
+    # CVE-2026-26007 fixed in 46.0.5
+# cx_oracle==8.3.0
+    # via -r requirements.in
+datetime==5.5
+    # via -r requirements.in
+distro==1.9.0
+    # via openai
+dnspython==2.7.0
+    # via pymongo
+et-xmlfile==2.0.0
+    # via openpyxl
+faiss-cpu==1.11.0.post1
+    # via -r requirements.in
+
+faker==40.11.0    
+
+fastapi==0.128.0
+    # via -r requirements.in
+#filelock==3.16.1
+    # via
+    #   huggingface-hub
+    #   transformers
+flask>=3.1.1
+    # via -r requirements.in
+frozenlist==1.5.0
+    # via
+    #   aiohttp
+    #   aiosignal
+fsspec==2024.12.0
+    # via huggingface-hub
+h11>=0.16.0
+    # via
+    #   httpcore
+    #   uvicorn
+httpcore>=1.0.9
+    # via httpx
+httpx==0.28.1
+    # via
+    #   -r requirements.in
+    #   langgraph-sdk
+    #   langsmith
+    #   mcp
+    #   openai
+httpx-sse==0.4.0
+    # via
+    #   -r requirements.in
+    #   mcp
+#huggingface-hub==0.27.1
+    # via
+    #   tokenizers
+    #   transformers
+ibm_db==3.2.8
+
+idna==3.10
+    # via
+    #   anyio
+    #   httpx
+    #   requests
+    #   yarl
+isodate==0.6.1
+    # via
+    #   azure-search-documents
+    #   azure-storage-blob
+    #   msrest
+itsdangerous==2.2.0
+    # via flask
+jinja2>=3.1.6
+    # via flask
+jiter==0.13.0
+    # via openai
+jsonpatch==1.33
+    # via langchain-core
+jsonpointer==3.0.0
+    # via jsonpatch
+jsonschema==4.23.0
+    # via mcp
+jsonschema-specifications==2024.10.1
+    # via jsonschema
+
+# ============================================================
+# UPGRADED: LangChain / LangGraph ecosystem (CVE-2026-28277)
+# ============================================================
+langchain==1.2.10
+    # via -r requirements.in
+langchain-core==1.2.17
+    # via
+    #   langchain
+    #   langchain-mcp-adapters
+    #   langchain-openai
+    #   langchain-text-splitters
+    #   langgraph
+    #   langgraph-checkpoint
+    #   langgraph-prebuilt
+# langchain-mcp removed: all versions pin langchain-core~=0.3.x (incompatible with 1.x upgrade)
+# Code only imports from langchain_mcp_adapters — use that instead
+langchain-mcp-adapters==0.2.1
+    # via -r requirements.in
+langchain-openai==1.1.10
+    # via -r requirements.in
+langchain-text-splitters==1.1.1
+    # via langchain
+langgraph==1.0.10
+    # via -r requirements.in
+langgraph-checkpoint==4.1.1
+#langgraph-checkpoint==4.0.1
+    # via langgraph
+langgraph-prebuilt==1.0.8
+    # via langgraph
+langgraph-sdk==0.3.9
+    # via langgraph
+langsmith==0.7.14
+    # via
+    #   langchain
+    #   langchain-core
+# ============================================================
+
+lxml==5.3.0
+    # via
+    #   python-docx
+    #   python-pptx
+markdown==3.10
+markupsafe==3.0.2
+    # via
+    #   jinja2
+    #   werkzeug
+mcp==1.23.0
+    # via
+    #   -r requirements.in
+    #   langchain-mcp-adapters
+    # CVE-2025-66416 fixed in 1.23.0
+motor==3.7.1
+    # via -r requirements.in
+msal==1.33.0
+msgpack==1.2.1
+#msgpack==1.1.0
+    # via langgraph-checkpoint
+msrest==0.7.1
+    # via azure-ai-formrecognizer
+multidict==6.1.0
+    # via
+    #   aiohttp
+    #   yarl
+nest-asyncio==1.6.0
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+    # via
+    #   -r requirements.in
+    #   faiss-cpu
+    #   langchain
+    #   pandas
+    #   scipy
+    #   transformers
+oauthlib==3.2.2
+    # via requests-oauthlib
+openai==2.26.0
+    # via
+    #   -r requirements.in
+    #   langchain-openai
+openpyxl==3.1.5
+    # via -r requirements.in
+oracledb==3.3.0
+# orjson==3.10.14
+orjson==3.11.5
+    # via
+    #   langgraph-sdk
+    #   langsmith
+ormsgpack==1.12.2
+    # via langgraph-checkpoint
+packaging==24.2
+    # via
+    #   faiss-cpu
+    #   huggingface-hub
+    #   langchain-core
+    #   transformers
+pandas==2.3.3
+    # via -r requirements.in
+polars==1.33.1
+    # via -r requirements.in
+
+pathlib==1.0.1
+    # via -r requirements.in
+#pdfminer-six==20231228
+pdfminer.six==20251230
+    # via
+    #   -r requirements.in
+    #   pdfplumber
+#pdfplumber==0.11.5
+pdfplumber==0.11.9
+    # via -r requirements.in
+pillow==12.1.1
+    # via
+    #   pdfplumber
+    #   python-pptx
+    # CVE-2026-25990 fixed in 12.1.1
+propcache==0.2.1
+    # via
+    #   aiohttp
+    #   yarl
+psutil==7.0.0
+    # via -r requirements.in
+pyarrow==23.0.1    
+pycparser==2.22
+    # via cffi
+pydantic==2.11.0
+    # via
+    #   -r requirements.in
+    #   fastapi
+    #   langchain
+    #   langchain-core
+    #   langsmith
+    #   mcp
+    #   openai
+    #   pydantic-settings
+    # mcp 1.23.0 requires pydantic>=2.11.0
+pydantic-core==2.33.0
+    # via pydantic
+typing-inspection==0.4.2
+    # via pydantic
+pydantic-settings==2.7.1
+    # via
+    #   -r requirements.in
+    #   mcp
+pyjwt==2.10.1
+    # via -r requirements.in
+pymongo==4.10.1
+    # via
+    #   -r requirements.in
+    #   motor
+pymupdf==1.25.4
+    # via
+    #   -r requirements.in
+    #   pymupdf4llm
+pymupdf4llm==0.0.19
+    # via -r requirements.in
+pyodbc==5.2.0
+    # via -r requirements.in
+pypdfium2==4.30.1
+    # via pdfplumber
+python-dateutil==2.9.0.post0
+    # via pandas
+python-docx==1.1.2
+    # via -r requirements.in
+python-dotenv==1.0.1
+    # via
+    #   -r requirements.in
+    #   pydantic-settings
+python-multipart==0.0.22
+    # via
+    #   -r requirements.in
+    #   mcp
+    # CVE-2026-24486 fixed in 0.0.22
+python-pptx==1.0.2
+    # via -r requirements.in
+pytz==2024.2
+    # via
+    #   -r requirements.in
+    #   datetime
+    #   pandas
+pyyaml==6.0.2
+    # via
+    #   -r requirements.in
+    #   huggingface-hub
+    #   langchain
+    #   langchain-core
+    #   transformers
+referencing==0.36.2
+    # via
+    #   jsonschema
+    #   jsonschema-specifications
+regex==2024.11.6
+    # via
+    #   tiktoken
+    #   transformers
+requests>=2.32.4
+    # via
+    #   -r requirements.in
+    #   azure-core
+    #   huggingface-hub
+    #   langchain
+    #   langsmith
+    #   msrest
+    #   requests-oauthlib
+    #   requests-toolbelt
+    #   tiktoken
+    #   transformers
+requests-oauthlib==2.0.0
+    # via msrest
+requests-toolbelt==1.0.0
+    # via langsmith
+rpds-py==0.22.3
+    # via
+    #   jsonschema
+    #   referencing
+safetensors==0.5.2
+    # via transformers
+schedule==1.2.2
+    # via -r requirements.in
+scipy==1.15.1
+    # via -r requirements.in
+
+simple-ddl-parser==1.10.0    
+
+six==1.17.0
+    # via
+    #   azure-core
+    #   isodate
+    #   python-dateutil
+sniffio==1.3.1
+    # via
+    #   anyio
+    #   openai
+sqlalchemy==2.0.37
+    # via
+    #   -r requirements.in
+    #   langchain
+sse-starlette==3.0.2
+    # via mcp
+starlette==0.50.0
+    # via
+    #   -r requirements.in
+    #   fastapi
+    #   mcp
+tenacity==9.0.0
+    # via
+    #   langchain
+    #   langchain-core
+tiktoken==0.8.0
+    # via
+    #   -r requirements.in
+    #   langchain-openai
+#tokenizers==0.21.0
+    # via transformers
+tqdm==4.67.1
+    # via
+    #   -r requirements.in
+    #   huggingface-hub
+    #   openai
+    #   transformers
+#transformers==4.48.0
+    # via -r requirements.in
+tabulate==0.9.0
+typing-extensions==4.15.0
+    # via
+    #   anyio
+    #   typing-inspection
+    #   azure-ai-formrecognizer
+    #   azure-core
+    #   azure-search-documents
+    #   azure-storage-blob
+    #   fastapi
+    #   huggingface-hub
+    #   langchain-core
+    #   langchain-mcp
+    #   openai
+    #   pydantic
+    #   pydantic-core
+    #   python-docx
+    #   python-pptx
+    #   referencing
+    #   sqlalchemy
+tzdata==2024.2
+    # via pandas
+urllib3==2.6.3
+    # via requests
+    # CVE-2025-66418, CVE-2025-66471, CVE-2026-21441 fixed in 2.6.3
+uuid-utils==0.14.1
+    # via langchain-core
+uvicorn==0.34.0
+    # via
+    #   -r requirements.in
+    #   mcp
+werkzeug==3.1.6
+    # via flask
+    # CVE-2025-66221, CVE-2026-21860, CVE-2026-27199 fixed in 3.1.6
+xlsxwriter==3.2.5
+    # via python-pptx
+xmltodict==1.0.2
+xxhash==3.6.0
+    # via langgraph
+yarl==1.18.3
+    # via aiohttp
+zope-interface==7.2
+    # via datetime
+zstandard==0.25.0
+    # via langsmith 
+
+# ============================================================
+# Medicare Companion additions (app/MedicareCompanion)
+# Added for merge — all NEW packages, none of the above were modified.
+# Exact pins match what is installed & working in the venv; `pip check`
+# reports no dependency conflicts against the existing set.
+# ------------------------------------------------------------
+# RUNTIME — required to import app.MedicareCompanion.ep_tool
+# (Election Period Tool recalculation engine). openpyxl is already
+# pinned above, so it is NOT repeated here.
+formulas==1.3.4
+    # via app/MedicareCompanion (ep_tool)
+numpy-financial==1.0.0
+    # via formulas
+schedula==1.6.15
+    # via formulas
+# ------------------------------------------------------------
+# OFFLINE DATA-PREP ONLY — NOT included in this shared requirements
+# file. The Searchlight/KPIF/offshore crawler & scraper scripts
+# (kpif_crawler.py, kpif_scraper.py, offshore_crawler.py,
+# offshore_scraper.py, pro_scraper.py) need selenium + webdriver-manager,
+# but selenium 4.46.0 pins certifi>=2026.2.25 which conflicts with the
+# security-pinned certifi==2024.12.14 above and breaks the Docker build.
+# These scripts are offline tooling and are never imported by the
+# API/router runtime, so their deps are intentionally left out here.
+# To run the ingestion tooling locally, install them separately:
+#   pip install selenium==4.46.0 webdriver-manager==4.1.2
+# ============================================================
+
+pdfplumber
+python-docx
+openpyxl
+python-multipart
+pymongo
+python-pptx
+Pillow
+pytesseract
+msoffcrypto-tool
+lxml

@@ -1,0 +1,119 @@
+[
+  {
+    "Tier": "0",
+    "Election Period": "Reminders",
+    "Tier Notes": "Start at the top of the hierarchy and move down the hierarchy in order of each tier. ? Consider the effective date requested by the member. ? During AEP, use AEP if the member is requesting a 01/01 effective date. Consider another election period if they are requesting a different effective date. ? Only Group SEP allows for a retroactive enrollment date (with presence of group stamp). This is not a comprehensive list of election periods. Please refer to Searchlight for additional election period information.",
+    "Eligibility": "",
+    "Effective Date": "",
+    "Verification": "",
+    "Specific Election Period Notes": ""
+  },
+  {
+    "Tier": "1",
+    "Election Period": "IEP for Part D (E - NEW)",
+    "Tier Notes": "",
+    "Eligibility": "Month of member’s initial Part D entitlement, 3 months prior, and 3 months after. Receipt date (*) must fall into this 7-month timeframe.",
+    "Effective Date": "Routine, unless entitlement dates are in the future",
+    "Verification": "Check entitlement dates in MARx, or member attestation.",
+    "Specific Election Period Notes": "May not be applicable when entitlements have been end-dated and regained. Use initial entitlements when determining use."
+  },
+  {
+    "Tier": "1",
+    "Election Period": "2nd IEP for Part D (F - MRD)",
+    "Tier Notes": "",
+    "Eligibility": "Month of member’s 65th birthday (or 25th month of disability), the 3 months prior, and the 3 months after. Receipt date (*) must fall into this 7-month timeframe.",
+    "Effective Date": "The month of their 65th birthday or routine after the month of their 65th birthday. Note: If DOB is on the 1st of the month, entitlement starts the month before their 65th birthday.",
+    "Verification": "Check entitlement dates in MARx. Be vigilant of member’s DOB and when they first received entitlements.",
+    "Specific Election Period Notes": "Member initially received Parts A & B entitlements early due to disability."
+  },
+  {
+    "Tier": "1",
+    "Election Period": "ICEP (I - NEW)",
+    "Tier Notes": "",
+    "Eligibility": "Members who submit an enrollment for an MA or MAPD plan with a receipt date (*) that falls between the 3 months prior to their delayed initial entitlement thru the 1 month after their delayed entitlement.",
+    "Effective Date": "Routine, unless entitlement date is in the future",
+    "Verification": "Check entitlement dates in MARx, or member attestation.",
+    "Specific Election Period Notes": "Cannot be used to enroll into a Cost plan or Original Medicare.Ensure the new entitlement was not end dated and regained"
+  },
+  {
+    "Tier": "2",
+    "Election Period": "Medicare Advantage Open Enrollment Period (MA OEP)",
+    "Tier Notes": "",
+    "Eligibility": "NEW ENTITLEMENTS - Members who have Parts A & B (at least one of which is a new entitlement) and are currently enrolled in MA or MA-PD plan during their IEP/ICEP: The 3 months after the start of their new entitlement(s) to the 1 month after the start of their new entitlement(s). OLD ENTITLEMENTS - Members currently in MA or MA-PD plan: 01/01 - 03/31 only",
+    "Effective Date": "Routine",
+    "Verification": "Check member’s current plan in MARx. Verify plan type using the MA Contract Directory in Training Hub.",
+    "Specific Election Period Notes": "Can only be used once per year. Cannot be used for individuals currently in Original Medicare or a Cost plan. Utilize the job aids and Decision Tree in the Training Hub for help."
+  },
+  {
+    "Tier": "3 - SEPs",
+    "Election Period": "Group (EGHP) (W - LEC)",
+    "Tier Notes": "Use other election periods before 5-star SEP (if available), which can be used once per year.",
+    "Eligibility": "Members entering, existing on, or ending coverage with an employer or union-sponsored plan.",
+    "Effective Date": "-Member may choose eff. date of up to 3 months after KP receipt date. -If a group stamp is present, can qualify for an eff. date up to 3 months prior to KP receipt date. -If member attests but date is blank, use routine eff. date.",
+    "Verification": "EF sent in by group, or member attestation. Can be used to enroll onto DPA or EGHP plans. Check membership system for existing or ending group membership.",
+    "Specific Election Period Notes": "The only election period that allows for a retroactive eff. date (note: not available for DPA enrollments). May use if enrolling on group sponsored Doc Type. ? 2012 Connector ARHE (Aon Hewitt) ? 2112 Connector TW (Towers Watson) ? 2512 Connector KPR (KP Retiree)"
+  },
+  {
+    "Tier": "3",
+    "Election Period": "Permanent Move (V – MOV or INC)",
+    "Tier Notes": "Use other election periods before 5-star SEP (if available), which can be used once per year.",
+    "Eligibility": "Members who move out of the service area of their current plan, including members released from incarceration. Eligibility begins the month before the move (if member gives KP advanced notice), the date of the move, or upon disenrollment from their previous plan for being Out of Area (OOA). SEP continues for 2 full months following the month the SEP began, OR 2 full months following the month of the move (whichever is later). Please see DLP for more details.",
+    "Effective Date": "Eff. date must be date of the move or after. Member can select date up to 3 months from receipt date.",
+    "Verification": "Member attestation Check MP to see if member is in OOA/ PBP tracking or if tracking ended within the last 2 months.",
+    "Specific Election Period Notes": "If permanent move date is in the future, eff. date cannot be prior to move date."
+  },
+  {
+    "Tier": "3",
+    "Election Period": "Gov’t Declared Emergency/ Disaster (S - DST)",
+    "Tier Notes": "Use other election periods before 5-star SEP (if available), which can be used once per year.",
+    "Eligibility": "Members who were unable to use an election period to enroll in a Medicare plan due to a government-declared emergency or disaster. The member (or their healthcare decision maker) reside(d) in a county for which FEMA declared an emergency or major disaster. They are designated as eligible to apply for individual or public level assistance. They had another valid election period at the time of the incident and did not make an election during that other valid election period.",
+    "Effective Date": "Routine",
+    "Verification": "Member attestation For verbal attestations, request proof of living in an impacted area and document this request (per CMS guidelines). However, continue processing using this SEP even if we don’t receive proof.",
+    "Specific Election Period Notes": ""
+  },
+  {
+    "Tier": "3",
+    "Election Period": "CMS & State\u0002Initiated (U - DIF)",
+    "Tier Notes": "Use other election periods before 5-star SEP (if available), which can be used once per year.",
+    "Eligibility": "Members enrolled in a plan by CMS or their State. Eligibility lasts for 3 months after current plan’s eff. date or notification of coverage for current plan, whichever is later.",
+    "Effective Date": "Routine",
+    "Verification": "Member attestation",
+    "Specific Election Period Notes": ""
+  },
+  {
+    "Tier": "3",
+    "Election Period": "Gain, Loss, or Change in Dual/LIS status (U - MCD or NLS)",
+    "Tier Notes": "Use other election periods before 5-star SEP (if available), which can be used once per year.",
+    "Eligibility": "Members who gain, lose, or have a change in the level of assistance they receive for Medicaid or LIS are eligible to use U-SEP beginning within 3 months of the change, or notification of the change, whichever is later.",
+    "Effective Date": "Routine",
+    "Verification": "Check MARx for any changes to member’s Medicaid or LIS status within last 3 months, or member attestation.",
+    "Specific Election Period Notes": "Utilize the job aid in the Training Hub for help."
+  },
+  {
+    "Tier": "3",
+    "Election Period": "5-star (R - 5ST)",
+    "Tier Notes": "Use other election periods before 5-star SEP (if available), which can be used once per year.",
+    "Eligibility": "Member living in a region with a 5-star rated plan who submits an enrollment with a receipt date between December 8th and November 30th of the following year and hasn’t used 5-star SEP yet during that period.",
+    "Effective Date": "Routine",
+    "Verification": "Verify member has not used 5-star SEP for that calendar year in MARx.",
+    "Specific Election Period Notes": "Among the SEPs/Tier 3, use 5-star SEP (if available) as a last option. 5-star SEP not available between 12/01-12/07 each year."
+  },
+  {
+    "Tier": "4",
+    "Election Period": "Annual Election Period (AEP)",
+    "Tier Notes": "10/15 - 12/07",
+    "Eligibility": "Members who submit an enrollment with a receipt date between 10/15 – 12/07.",
+    "Effective Date": "1-Jan",
+    "Verification": "Verify receipt date and requested eff. date match those of AEP.",
+    "Specific Election Period Notes": "If requested eff. date is not 01/01, look for another election period. If eff. date is not specified, call member."
+  },
+  {
+    "Tier": "5",
+    "Election Period": "Open Enrollment Period for Institutionalized Individuals (OEPI)",
+    "Tier Notes": "",
+    "Eligibility": "Members moving into, residing in, or moving out of a long-term care facility, including a skilled nursing facility, rehab facility, psychiatric hospital, or long-term care hospital. Eligibility begins when the member moves into a long-term care facility and ends 2 full months after the month the member moves out of the facility.",
+    "Effective Date": "Routine",
+    "Verification": "Member attestation",
+    "Specific Election Period Notes": "Can be used before 5-star SEP (if available) if member only has OEPI and those SEPs available."
+  }
+]

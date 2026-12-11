@@ -1,0 +1,650 @@
+{
+  "1234567": {
+    "mrn": "1234567",
+    "region_code": "NCR",
+    "member_name": "Maria Johnson",
+    "date_of_birth": "1952-07-14",
+    "status": "Active",
+    "address": {
+      "street": "1234 Oak Lane",
+      "city": "Rockville",
+      "state": "MD",
+      "zip": "20850"
+    },
+    "service_area": "Mid-Atlantic States",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2017-07-01", "entitlement_date": "2017-07-01" },
+      "part_b": { "enrolled": true, "effective_date": "2017-07-01", "entitlement_date": "2017-07-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage (HMO)", "enrolled": true, "contract": "H0524", "pbp": "003" },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage (HMO)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "164.90", "part_b_premium": "174.70", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2017-01-01"
+  },
+  "7890123": {
+    "mrn": "7890123",
+    "region_code": "NCR",
+    "member_name": "James Williams",
+    "date_of_birth": "1948-03-22",
+    "status": "Active",
+    "address": {
+      "street": "8910 Capitol Heights Blvd",
+      "city": "Capitol Heights",
+      "state": "MD",
+      "zip": "20743"
+    },
+    "service_area": "Mid-Atlantic States",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2013-03-01", "entitlement_date": "2013-03-01" },
+      "part_b": { "enrolled": true, "effective_date": "2013-03-01", "entitlement_date": "2013-03-01" },
+      "part_c": { "plan": "N/A", "enrolled": false },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "IEP (Initial Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "Paper Enrollment Form",
+    "recommended_product": "Kaiser Senior Advantage (HMO)",
+    "effective_date": "2026-04-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": true,
+    "premium": { "monthly_amount": "0.00", "part_b_premium": "0.00", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2013-07-01"
+  },
+  "9876543": {
+    "mrn": "9876543",
+    "region_code": "SCR",
+    "member_name": "Linda Garcia",
+    "date_of_birth": "1955-11-05",
+    "status": "Active",
+    "address": {
+      "street": "456 Pacific Ave",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90012"
+    },
+    "service_area": "Southern California",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2020-11-01", "entitlement_date": "2020-11-01" },
+      "part_b": { "enrolled": true, "effective_date": "2020-11-01", "entitlement_date": "2020-11-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage Plus (HMO-POS)", "enrolled": true, "contract": "H0524", "pbp": "010" },
+      "part_d": { "plan": "Kaiser Permanente Senior Advantage Rx (HMO)", "enrolled": true, "contract": "H0524", "pbp": "010" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage Plus (HMO-POS)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "230.40", "part_b_premium": "174.70", "part_c_premium": "55.70", "part_d_premium": "0.00" },
+    "coverage_start_date": "2020-01-01"
+  },
+  "6543210": {
+    "mrn": "6543210",
+    "region_code": "SCR",
+    "member_name": "Robert Davis",
+    "date_of_birth": "1943-09-30",
+    "status": "Termed",
+    "address": {
+      "street": "789 Mountain View Dr",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85001"
+    },
+    "service_area": "Southern California",
+    "in_service_area": false,
+    "eligibility_systems": ["MARx"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2008-09-01", "entitlement_date": "2008-09-01" },
+      "part_b": { "enrolled": false },
+      "part_c": { "plan": "N/A", "enrolled": false },
+      "part_d": { "plan": "N/A", "enrolled": false }
+    },
+    "election_period": "SEP (Special Election Period) - Move out of service area",
+    "enrollment_group": "N/A - Termed",
+    "enrollment_mechanism": "N/A - Termed",
+    "recommended_product": "N/A - Member is outside service area",
+    "effective_date": "N/A",
+    "beq_response": {
+      "match": false,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": false,
+        "mismatch_notes": "Part B not active in MARx — member dropped Part B coverage"
+      }
+    },
+    "enrollment_request": {
+      "complete": false,
+      "missing_items": ["Part B enrollment required", "Updated address within service area"]
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "0.00" },
+    "coverage_start_date": "2015-03-01"
+  },
+  "1122334": {
+    "mrn": "1122334",
+    "region_code": "MAS",
+    "member_name": "Patricia Brown",
+    "date_of_birth": "1950-01-18",
+    "status": "Active",
+    "address": {
+      "street": "321 Commonwealth Ave",
+      "city": "Boston",
+      "state": "MA",
+      "zip": "02115"
+    },
+    "service_area": "Mid-Atlantic States",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2015-01-01", "entitlement_date": "2015-01-01" },
+      "part_b": { "enrolled": true, "effective_date": "2015-01-01", "entitlement_date": "2015-01-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage Basic (HMO)", "enrolled": true, "contract": "H0524", "pbp": "001" },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage Basic (HMO)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "125.00", "part_b_premium": "174.70", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2019-06-01"
+  },
+  "4455667": {
+    "mrn": "4455667",
+    "region_code": "HAW",
+    "member_name": "Michael Hernandez",
+    "date_of_birth": "1957-04-09",
+    "status": "Active",
+    "address": {
+      "street": "55 Ala Moana Blvd",
+      "city": "Honolulu",
+      "state": "HI",
+      "zip": "96813"
+    },
+    "service_area": "Hawaii",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ"],
+    "entitlement_reason": "Disability (under 65)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2019-04-01", "entitlement_date": "2019-04-01" },
+      "part_b": { "enrolled": true, "effective_date": "2019-04-01", "entitlement_date": "2019-04-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage (HMO)", "enrolled": true, "contract": "H2075", "pbp": "002" },
+      "part_d": { "plan": "N/A", "enrolled": false }
+    },
+    "election_period": "ICEP (Initial Coverage Election Period)",
+    "enrollment_group": "Employer Group Medicare",
+    "enrollment_mechanism": "Employer Group Enrollment via 834 Transaction",
+    "recommended_product": "Kaiser Senior Advantage (HMO) with Part D",
+    "effective_date": "2026-07-01",
+    "beq_response": {
+      "match": false,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": false,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true,
+        "mismatch_notes": "Gender on enrollment form is 'M', BEQ response shows 'F' — verify with member"
+      }
+    },
+    "enrollment_request": {
+      "complete": false,
+      "missing_items": ["Gender discrepancy must be resolved", "Part D election not indicated on form"]
+    },
+    "lis_eligible": true,
+    "premium": { "monthly_amount": "78.50", "part_b_premium": "0.00", "part_c_premium": "78.50", "part_d_premium": "0.00" },
+    "coverage_start_date": "2022-01-01"
+  },
+  "7788990": {
+    "mrn": "7788990",
+    "region_code": "COL",
+    "member_name": "Jennifer Lopez",
+    "date_of_birth": "1946-12-25",
+    "status": "Active",
+    "address": {
+      "street": "100 Colfax Ave",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80202"
+    },
+    "service_area": "Colorado",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2011-12-01", "entitlement_date": "2011-12-01" },
+      "part_b": { "enrolled": true, "effective_date": "2011-12-01", "entitlement_date": "2011-12-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage Plus (HMO-POS)", "enrolled": true, "contract": "H2076", "pbp": "005" },
+      "part_d": { "plan": "Kaiser Permanente Senior Advantage Rx (HMO)", "enrolled": true, "contract": "H2076", "pbp": "005" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage Plus (HMO-POS)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "174.70", "part_b_premium": "174.70", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2018-10-01"
+  },
+  "9900112": {
+    "mrn": "9900112",
+    "region_code": "NWR",
+    "member_name": "William Anderson",
+    "date_of_birth": "1953-08-17",
+    "status": "Active",
+    "address": {
+      "street": "5500 NE Sandy Blvd",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97213"
+    },
+    "service_area": "Northwest",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2018-08-01", "entitlement_date": "2018-08-01" },
+      "part_b": { "enrolled": true, "effective_date": "2018-08-01", "entitlement_date": "2018-08-01" },
+      "part_c": { "plan": "N/A", "enrolled": false },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "OEP (Open Enrollment Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "Telephonic Enrollment",
+    "recommended_product": "Kaiser Senior Advantage (HMO)",
+    "effective_date": "2026-02-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": false,
+      "missing_items": ["PCP selection not provided"]
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "164.90", "part_b_premium": "174.70", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2021-04-01"
+  },
+  "2233445": {
+    "mrn": "2233445",
+    "region_code": "GGA",
+    "member_name": "Elizabeth Moore",
+    "date_of_birth": "1959-06-03",
+    "status": "Pending",
+    "address": {
+      "street": "900 Market St",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94102"
+    },
+    "service_area": "Northern California",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ"],
+    "entitlement_reason": "ESRD (End-Stage Renal Disease)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2024-06-01", "entitlement_date": "2024-06-01" },
+      "part_b": { "enrolled": false },
+      "part_c": { "plan": "N/A", "enrolled": false },
+      "part_d": { "plan": "N/A", "enrolled": false }
+    },
+    "election_period": "ICEP (Initial Coverage Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "Paper Enrollment Form",
+    "recommended_product": "Kaiser Senior Advantage (HMO)",
+    "effective_date": "2026-07-01",
+    "beq_response": {
+      "match": false,
+      "details": {
+        "name_match": true,
+        "dob_match": false,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": false,
+        "mismatch_notes": "DOB on enrollment form is 1959-06-30, BEQ shows 1959-06-03. Part B not active — member must enroll in Part B before Part C enrollment."
+      }
+    },
+    "enrollment_request": {
+      "complete": false,
+      "missing_items": ["Part B enrollment required before proceeding", "DOB discrepancy must be resolved", "Signature date missing on form"]
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "0.00" },
+    "coverage_start_date": "2025-01-01"
+  },
+  "1109876543": {
+    "mrn": "1109876543",
+    "region_code": "NCR",
+    "member_name": "David Rodriguez",
+    "date_of_birth": "1941-02-28",
+    "status": "Active",
+    "address": {
+      "street": "2200 Georgia Ave NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "20001"
+    },
+    "service_area": "Mid-Atlantic States",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2006-02-01", "entitlement_date": "2006-02-01" },
+      "part_b": { "enrolled": true, "effective_date": "2006-02-01", "entitlement_date": "2006-02-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage (HMO)", "enrolled": true, "contract": "H0524", "pbp": "003" },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage (HMO)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": true,
+    "premium": { "monthly_amount": "0.00", "part_b_premium": "0.00", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2006-07-01"
+  },
+  "0087654321": {
+    "mrn": "0087654321",
+    "region_code": "SCR",
+    "member_name": "Susan Martinez",
+    "date_of_birth": "1954-10-12",
+    "status": "Active",
+    "address": {
+      "street": "1500 Sunset Blvd",
+      "city": "San Diego",
+      "state": "CA",
+      "zip": "92101"
+    },
+    "service_area": "Southern California",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2019-10-01", "entitlement_date": "2019-10-01" },
+      "part_b": { "enrolled": true, "effective_date": "2019-10-01", "entitlement_date": "2019-10-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage Basic (HMO)", "enrolled": true, "contract": "H0524", "pbp": "001" },
+      "part_d": { "plan": "Kaiser Permanente Senior Advantage Rx (HMO)", "enrolled": true, "contract": "H0524", "pbp": "001" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage Basic (HMO)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "230.40", "part_b_premium": "174.70", "part_c_premium": "55.70", "part_d_premium": "0.00" },
+    "coverage_start_date": "2019-01-01"
+  },
+  "5551234567": {
+    "mrn": "5551234567",
+    "region_code": "",
+    "member_name": "Richard Taylor",
+    "date_of_birth": "1947-05-20",
+    "status": "Active",
+    "address": {
+      "street": "77 Beale St",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94105"
+    },
+    "service_area": "Northern California",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2012-05-01", "entitlement_date": "2012-05-01" },
+      "part_b": { "enrolled": true, "effective_date": "2012-05-01", "entitlement_date": "2012-05-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage (HMO)", "enrolled": true, "contract": "H0524", "pbp": "003" },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Individual Medicare",
+    "enrollment_mechanism": "CMS Online Enrollment (OEC)",
+    "recommended_product": "Kaiser Senior Advantage (HMO)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "125.00", "part_b_premium": "174.70", "part_c_premium": "0.00", "part_d_premium": "0.00" },
+    "coverage_start_date": "2016-01-01"
+  },
+  "1223456": {
+    "mrn": "1223456",
+    "region_code": "",
+    "member_name": "Karen Wilson",
+    "date_of_birth": "1951-08-11",
+    "status": "Active",
+    "address": {
+      "street": "3300 Wilshire Blvd",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90010"
+    },
+    "service_area": "Southern California",
+    "in_service_area": true,
+    "eligibility_systems": ["MARx", "BEQ", "KPHC"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2016-08-01", "entitlement_date": "2016-08-01" },
+      "part_b": { "enrolled": true, "effective_date": "2016-08-01", "entitlement_date": "2016-08-01" },
+      "part_c": { "plan": "Kaiser Senior Advantage Plus (HMO-POS)", "enrolled": true, "contract": "H0524", "pbp": "010" },
+      "part_d": { "plan": "Kaiser Permanente Medicare Part D", "enrolled": true, "contract": "S5601", "pbp": "008" }
+    },
+    "election_period": "AEP (Annual Election Period)",
+    "enrollment_group": "Employer Group Medicare",
+    "enrollment_mechanism": "Employer Group Enrollment via 834 Transaction",
+    "recommended_product": "Kaiser Senior Advantage Plus (HMO-POS)",
+    "effective_date": "2026-01-01",
+    "beq_response": {
+      "match": true,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true
+      }
+    },
+    "enrollment_request": {
+      "complete": true,
+      "missing_items": []
+    },
+    "lis_eligible": true,
+    "premium": { "monthly_amount": "78.50", "part_b_premium": "0.00", "part_c_premium": "78.50", "part_d_premium": "0.00" },
+    "coverage_start_date": "2020-07-01"
+  },
+  "7654321": {
+    "mrn": "7654321",
+    "region_code": "",
+    "member_name": "Thomas Smith",
+    "date_of_birth": "1944-03-07",
+    "status": "Termed",
+    "address": {
+      "street": "200 E Flamingo Rd",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip": "89109"
+    },
+    "service_area": "Southern California",
+    "in_service_area": false,
+    "eligibility_systems": ["MARx"],
+    "entitlement_reason": "Age (65+)",
+    "medicare_parts": {
+      "part_a": { "enrolled": true, "effective_date": "2009-03-01", "entitlement_date": "2009-03-01" },
+      "part_b": { "enrolled": true, "effective_date": "2009-03-01", "entitlement_date": "2009-03-01" },
+      "part_c": { "plan": "N/A", "enrolled": false },
+      "part_d": { "plan": "N/A", "enrolled": false }
+    },
+    "election_period": "SEP (Special Election Period) - Move out of service area",
+    "enrollment_group": "N/A - Termed",
+    "enrollment_mechanism": "N/A - Termed",
+    "recommended_product": "N/A - Member is outside service area",
+    "effective_date": "N/A",
+    "beq_response": {
+      "match": false,
+      "details": {
+        "name_match": true,
+        "dob_match": true,
+        "gender_match": true,
+        "medicare_id_match": true,
+        "part_a_date_match": true,
+        "part_b_date_match": true,
+        "mismatch_notes": "Address on file is outside KP service area — member relocated to Las Vegas, NV"
+      }
+    },
+    "enrollment_request": {
+      "complete": false,
+      "missing_items": ["Member is outside service area — cannot enroll", "Disenrollment letter sent"]
+    },
+    "lis_eligible": false,
+    "premium": { "monthly_amount": "0.00" },
+    "coverage_start_date": "2010-01-01"
+  }
+}

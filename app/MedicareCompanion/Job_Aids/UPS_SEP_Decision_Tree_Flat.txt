@@ -1,0 +1,601 @@
+U-SEP / S-SEP ELIGIBILITY — FLATTENED DECISION PATHS
+============================================================
+
+Each rule below is one complete, independent path from start to a final result. Read a rule top to bottom: every bracketed [YES]/[NO] condition must ALL be true for that rule's outcome to apply. Find the single rule whose conditions all match the member; its RESULT is the answer. You do not need to follow node IDs or jump around — each rule already contains the full chain of reasoning.
+
+ELIGIBLE FOR U-SEP / S-SEP
+--------------------------
+Rule 3  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Did the member attest to MCD
+   5. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   6. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 4  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [YES] Did the member attest to MCD
+   5. [NO] Did the member provide an attestation date
+
+Rule 7  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 8  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [YES] Is the date provided within the last 3 months
+
+Rule 11  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [NO] Did the member attest to MCD
+   6. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   7. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 12  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [YES] Did the member attest to MCD
+   6. [NO] Did the member provide an attestation date
+
+Rule 15  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [YES] Did the member attest to MCD
+   6. [YES] Did the member provide an attestation date
+   7. [NO] Is the date provided within the last 3 months
+   8. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   9. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 16  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [YES] Did the member attest to MCD
+   6. [YES] Did the member provide an attestation date
+   7. [YES] Is the date provided within the last 3 months
+
+Rule 17  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [YES] Was “Loss of SNP” the termination reason
+
+Rule 20  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [NO] Did the member attest to MCD
+   5. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   6. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 21  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [YES] Did the member attest to MCD
+   5. [NO] Did the member provide an attestation date
+
+Rule 24  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 25  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [YES] Is the date provided within the last 3 months
+
+Rule 26  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [YES] Is the member in SNP tracking
+
+Rule 29  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Did the member attest to MCD
+   5. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   6. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 30  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Did the member attest to MCD
+   5. [NO] Did the member provide an attestation date
+
+Rule 33  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 34  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [YES] Is the date provided within the last 3 months
+
+Rule 37  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Did the member attest to MCD
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 38  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [YES] Did the member attest to MCD
+   7. [NO] Did the member provide an attestation date
+
+Rule 41  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [NO] Is the date provided within the last 3 months
+   9. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   10. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 42  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [YES] Is the date provided within the last 3 months
+
+Rule 45  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [NO] Did the member attest to MCD
+   8. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   9. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 46  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [YES] Did the member attest to MCD
+   8. [NO] Did the member provide an attestation date
+
+Rule 49  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [YES] Did the member attest to MCD
+   8. [YES] Did the member provide an attestation date
+   9. [NO] Is the date provided within the last 3 months
+   10. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   11. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 50  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [YES] Did the member attest to MCD
+   8. [YES] Did the member provide an attestation date
+   9. [YES] Is the date provided within the last 3 months
+
+Rule 51  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [YES] Was “Loss of SNP” the termination reason
+
+Rule 54  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [NO] Did the member attest to MCD
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 55  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [YES] Did the member attest to MCD
+   7. [NO] Did the member provide an attestation date
+
+Rule 58  =>  RESULT: ELIGIBLE — Member is eligible for U-SEP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [NO] Is the date provided within the last 3 months
+   9. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   10. [YES] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+
+Rule 59  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [YES] Is the date provided within the last 3 months
+
+Rule 60  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [YES] Is the member in SNP tracking
+
+Rule 61  =>  RESULT: ELIGIBLE — Member is eligible for S-SEP for Loss of SNP
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [YES] Is the Loss of SNP date within the last 3 months
+
+NOT ELIGIBLE FOR U-SEP / S-SEP
+------------------------------
+Rule 1  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Did the member attest to MCD
+   5. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 2  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Did the member attest to MCD
+   5. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   6. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 5  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 6  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 9  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [NO] Did the member attest to MCD
+   6. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 10  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [NO] Did the member attest to MCD
+   6. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   7. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 13  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [YES] Did the member attest to MCD
+   6. [YES] Did the member provide an attestation date
+   7. [NO] Is the date provided within the last 3 months
+   8. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 14  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [NO] Is the member currently active on a KP SNP product
+   3. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   4. [NO] Was “Loss of SNP” the termination reason
+   5. [YES] Did the member attest to MCD
+   6. [YES] Did the member provide an attestation date
+   7. [NO] Is the date provided within the last 3 months
+   8. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   9. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 18  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [NO] Did the member attest to MCD
+   5. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 19  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [NO] Did the member attest to MCD
+   5. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   6. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 22  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 23  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [NO] Did the member attest to a Loss of SNP
+   2. [YES] Is the member currently active on a KP SNP product
+   3. [NO] Is the member in SNP tracking
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 27  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Did the member attest to MCD
+   5. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 28  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Did the member attest to MCD
+   5. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   6. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 31  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 32  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [NO] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Did the member attest to MCD
+   5. [YES] Did the member provide an attestation date
+   6. [NO] Is the date provided within the last 3 months
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 35  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Did the member attest to MCD
+   7. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 36  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Did the member attest to MCD
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 39  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [NO] Is the date provided within the last 3 months
+   9. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 40  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [NO] Was the member terminated from a KP SNP product within the last 3 months
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [NO] Is the date provided within the last 3 months
+   9. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   10. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 43  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [NO] Did the member attest to MCD
+   8. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 44  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [NO] Did the member attest to MCD
+   8. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   9. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 47  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [YES] Did the member attest to MCD
+   8. [YES] Did the member provide an attestation date
+   9. [NO] Is the date provided within the last 3 months
+   10. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 48  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [NO] Is the member currently active on a KP SNP product
+   5. [YES] Was the member terminated from a KP SNP product within the last 3 months
+   6. [NO] Was “Loss of SNP” the termination reason
+   7. [YES] Did the member attest to MCD
+   8. [YES] Did the member provide an attestation date
+   9. [NO] Is the date provided within the last 3 months
+   10. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   11. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 52  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [NO] Did the member attest to MCD
+   7. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 53  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [NO] Did the member attest to MCD
+   7. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   8. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 56  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [NO] Is the date provided within the last 3 months
+   9. [NO] Does the member have (or did they recently have) a Dual or LIS eligible status
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Rule 57  =>  RESULT: NOT ELIGIBLE — Member is NOT eligible for U-SEP or S-SEP.
+   1. [YES] Did the member attest to a Loss of SNP
+   2. [NO] Is the Loss of SNP date within the last 3 months
+   3. [YES] Is the Loss of SNP date more than 6 months in the future from the receipt date
+   4. [YES] Is the member currently active on a KP SNP product
+   5. [NO] Is the member in SNP tracking
+   6. [YES] Did the member attest to MCD
+   7. [YES] Did the member provide an attestation date
+   8. [NO] Is the date provided within the last 3 months
+   9. [YES] Does the member have (or did they recently have) a Dual or LIS eligible status
+   10. [NO] Does MARx show the member gained, lost, or had a change in their Dual or LIS eligibility in the last 3 months
+   -> Why / next step: Determine if member qualifies for P-SEP or find another SEP.
+
+Total distinct paths: 61

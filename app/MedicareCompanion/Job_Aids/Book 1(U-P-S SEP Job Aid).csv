@@ -1,0 +1,141 @@
+Election Code,U-SEP,P-SEP,S-SEP
+Attestation Code(s),"MCD for changes in Medicaid
+NLS for changes in LIS",INT for Integrated Care ,"SNP for Loss of SNP
+"
+Who is Eligible? ,"Members who have gained, lost, or 
+have had a change in the level of 
+Medicaid or LIS they receive within 
+the last 3 months.","SEP ONLY for CA and HI regions.
+Full-benefit dually eligible
+members enrolling in one of KP’s
+qualifying fully integrated dual 
+eligible special needs plans (FIDE 
+SNP).
+
+Full-benefit dually eligible members (QMB+, SLMB+, FBDE)* enrolling in a fully integrated 
+dual eligible special needs plan (FIDE SNP), highly integrated dual eligible special needs 
+plan (HIDE SNP), or an applicable integrated plan (AIP). 
+Qualifying plans at KP include:
+• CA: Contract H8794 – All PBPs
+• HI: Contract H2704 – All PBPs
+*Full-benefit dually eligible individuals include qualified Medicare beneficiaries with full 
+Medicaid (QMB+), specified low-income Medicare beneficiaries with
+full Medicaid (SLMB+), full-benefit dually eligible individuals (FBDE).","Members who have recently been 
+termed from a SNP product for 
+Loss of SNP, or who are currently 
+in KP SNP tracking.
+? Members termed from SNP from 
+reasons other than Loss of SNP 
+do not qualify for this SEP.
+
+Members entitled to Medicare who have recently been termed from a SNP product for “Loss 
+of SNP”, or who are currently in KP SNP tracking."
+When are they Eligible? ,"Eligible within 3 months of the gain, 
+loss, or change in Medicaid/LIS.
+Full months are counted from the 
+1st of the month. If change occurs 
+after 1st, member gets the rest of 
+that month plus the following 3 full 
+months.
+
+Within 3 full months of any of the changes listed above
+• Full months are counted from the 1st of a month
+• If change occurs after the 1st, member gets the rest of that month plus the following 3 
+full months to qualify for this SEP","Eligible as long as they meet the 
+qualifications listed above. They are 
+allowed to use this SEP to change 
+plans up to once per month.
+","Eligible to use within 3 months of 
+being termed for Loss of SNP or 
+while in SNP tracking
+
+Within 3 months of being termed for “Loss of SNP”.
+OR 
+While in SNP tracking.
+Examples:
+• For Loss of SNP on 01/01, the 3 full month window is:
+01/01 - 03/31
+Jan + Feb + Mar
+• For Loss of SNP on 01/02, the 3 full month window is:
+01/02 - 04/30
+Jan + Feb + Mar + Apr"
+What is the Effective Date?,"Routine - 1
+st of the month following receipt date. ","Routine - 1
+st of the month following receipt date. ","Routine - 1
+st of the month following receipt date. "
+How do you Verify Eligibility? ,"1) If your attestation code is MCD -
+Member's attestation without a date 
+is acceptable. If date is provided, 
+date needs to be within the last 3 
+months.
+2) If your attestation code is NLS -
+Confirm MARx for any Medicaid/LIS 
+changes within the last 3 months.
+
+Member’s attestation is ONLY acceptable for attestation code MCD.","1) Verify member wants to enroll in 
+one of KP’s qualifying plans.
+2) Verify in DHCS and MARx that 
+the member has a full benefit 
+dual status.","Members attestation needs to be 
+confirmed in MARx and MP for 
+being termed from plan within the 
+last 3 months for Loss of SNP. If 
+verified, member is eligible.
+
+If member termed from KP SNP with “Loss of SNP” as the term reason, confirm that it’s 
+within the last 3 months.
+OR
+Member is currently in SNP tracking.
+OR
+If member attestation is confirmed in MARx and MP for being termed from plan within the 
+last 3 months for Loss of SNP. If verified, member is eligible."
+Who is NOT Eligible?,"Members who do not meet the specifications listed above.
+Changes in aid for State Pharmacy Assistance Programs (SPAPs) do not make someone 
+eligible to use this SEP","Members who are not full benefit duals or those who are enrolling on a non-qualifying KP 
+Medicare SNP plan.","Members who do not meet the specifications listed above.
+Members termed from SNP from reasons other than “Loss of SNP” do not qualify for this 
+SEP."
+Is there an EF Attestation?,Yes,No,Yes
+Notes,"Gain, Loss, or Change in 
+Dual/LIS Eligible Status?: Yes
+Gain, Loss, or Change in 
+last 3 months?: Yes
+Member Still Dual/LIS 
+Eligible?: Yes
+U-SEP Eligible?: Member is eligible for U-SEP.
+
+Gain, Loss, or Change in 
+Dual/LIS Eligible Status?: Yes
+Gain, Loss, or Change in 
+last 3 months?: Yes
+Member Still Dual/LIS 
+Eligible?: No
+U-SEP Eligible?: Yes, change in Dual/LIS eligibility occurred w/in last 3 
+months
+
+Gain, Loss, or Change in 
+Dual/LIS Eligible Status?: Yes
+Gain, Loss, or Change in 
+last 3 months?: No
+Member Still Dual/LIS 
+Eligible?: Yes
+U-SEP Eligible?: No, Dual/LIS eligibility changes must be w/in last 3 
+months.
+
+Gain, Loss, or Change in 
+Dual/LIS Eligible Status?: Yes
+Gain, Loss, or Change in 
+last 3 months?: No
+Member Still Dual/LIS 
+Eligible?: No
+U-SEP Eligible?: No, Dual/LIS eligibility changes must be w/in last 3 
+months; find another SEP
+
+Gain, Loss, or Change in 
+Dual/LIS Eligible Status?: No
+Gain, Loss, or Change in 
+last 3 months?: N/A
+Member Still Dual/LIS 
+Eligible?: N/A
+U-SEP Eligible?: No, U-SEP needs change in Dual/LIS eligibility; find 
+another SEP.",,

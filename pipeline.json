@@ -1,0 +1,181 @@
+{
+  "productName": "aiasstsvc",
+  "platformProject": "aisvc",
+  "imageDir": "hpts-aisvc",
+  "productTrack": "hptsaisvc",
+  "artifactType": "PYTHON",
+  "atlasId": "APP-7232",
+  "technicalSME": "H094087",
+  "asmNumber": "ASM0012575",
+  "defaultEmails": [
+    "Seshadri.K.Yilayavilli@kp.org"
+  ],
+  "artifactory-credential-id": "HPBIO-KPMC-ARTIFACTORY-TOKEN-DI",
+  "github-credentials-id": "HPBIO-KPMC-GITHUB-TOKEN-IL",
+  "stages": {
+    "pip-build": {
+      "skipTestFlag": true,
+      "shrinkwrap": false,
+      "pycovReportPath": "coverage.xml",
+      "sonarqube": true,
+      "java-version": "17",
+      "sonarExclusions": [],
+      "sonarCoverageExclusions": [],
+      "whiteHat": true,
+      "securityScan": {
+        "applicationID": "CAS-DEVOPS-HPTS-orchestration-app-api",
+        "applicationName": "hpts-orchestration-app-api",
+        "scanBranch": "main"
+      }
+    },
+    "imageBuild": {
+      "imageSecurityPolicy": "critical",
+      "namespace": "kp-hpts-aks-aisvc"
+    },
+    "aksDeploy": {
+      "cdDeploymentEnv": [
+        "dev", "uat"
+      ],
+      "helmTemplateVersion": "1.31.0",
+      "helmArtifactoryRepoUrl": "https://artifactory-bluemix.kp.org/artifactory/",
+      "helmArtifactoryCredentialsID": "devops-artifactory-automation-account",
+      "saveDeployment": true,
+      "deployEnvironments": {
+        "dev": {
+          "subscriptionId": "kp-azure-dev-02",
+          "resourceGroup": "kp-rg-cpe-aks-dev-02",
+          "clusterName": "kp-cpe-aks-dev-02",
+          "namespace": "kp-hpts-aks-aisvc-dev",
+          "tlscertupload": false,
+          "deleteResources": true,
+          "kpconfigInfo": {
+            "serviceName": "hpts-aisvc",
+            "profile": "orchestration-port-client-dev",
+            "label": "master",
+            "passEncryptFlag": false,
+            "configRefreshFlag": true,
+            "releaseComments": "Comments about dev release.",
+            "configJSONCredentialsID": "KPCONFIGHPTSAICREDSNONPROD"
+          },
+          "skipSecretCreation": {
+            "kpConfig": false,
+            "azServices": false,
+            "tlsCerts": false
+          }
+        },
+        "uat": {
+          "subscriptionId": "kp-azure-uat-01",
+          "resourceGroup": "kp-rg-cpe-aks-uat-01",
+          "clusterName": "kp-cpe-aks-uat-01",
+          "namespace": "kp-hpts-aks-aisvc-uat",
+          "tlscertupload": false,
+          "deleteResources": true,
+          "kpconfigInfo": {
+            "serviceName": "hpts-aisvc",
+            "profile": "orchestration-port-client-uat",
+            "label": "master",
+            "passEncryptFlag": false,
+            "configRefreshFlag": true,
+            "releaseComments": "Comments about UAT release.",
+            "configJSONCredentialsID": "KPCONFIGHPTSAICREDSNONPROD"
+          },
+          "skipSecretCreation": {
+            "kpConfig": false,
+            "azServices": false
+          }
+        },
+        "pp": {
+          "subscriptionId": "kp-azure-uat-01",
+          "resourceGroup": "kp-rg-cpe-aks-uat-01",
+          "clusterName": "kp-cpe-aks-uat-01",
+          "namespace": "kp-hpts-aks-aisvc-pp",
+          "tlscertupload": false,
+          "deleteResources": true,
+          "kpconfigInfo": {
+            "serviceName": "hpts-aisvc",
+            "profile": "orchestration-port-client-pp",
+            "label": "master",
+            "passEncryptFlag": false,
+            "configRefreshFlag": true,
+            "releaseComments": "Comments about PP release.",
+            "configJSONCredentialsID": "KPCONFIGHPTSAICREDSNONPROD"
+          },
+          "skipSecretCreation": {
+            "kpConfig": false,
+            "azServices": false
+          }
+        },
+        "psup": {
+          "subscriptionId": "kp-azure-prod-03",
+          "resourceGroup": "kp-rg-cpe-aks-wus2-prodsup03-01",
+          "clusterName": "kp-cpe-aks-wus2-prdsup03-01",
+          "namespace": "kp-hpts-aks-aisvc-psup",
+          "azLoginCredId": "AZ_LOGIN_PSUP_CRED",
+          "tlscertupload": false,
+          "deleteResources": true,
+          "kpconfigInfo": {
+            "serviceName": "hpts-aisvc",
+            "profile": "orchestration-port-client-psup",
+            "label": "master",
+            "passEncryptFlag": false,
+            "configRefreshFlag": true,
+            "releaseComments": "Comments about PSUP release.",
+            "configJSONCredentialsID": "KPCONFIGHPTSAICREDSPROD"
+          },
+          "skipSecretCreation": {
+            "kpConfig": false,
+            "azServices": false
+          }
+        },
+        "prod": {
+          "subscriptionId": "kp-azure-prod-03",
+          "resourceGroup": "kp-rg-cpe-aks-wus2-prod03-01",
+          "clusterName": "kp-cpe-aks-wus2-prod03-01",
+          "namespace": "kp-hpts-aks-aisvc-prod",
+          "tlscertupload": false,
+          "deleteResources": true,
+          "bluegreenValidationTimeOut": 60,
+          "certsUploadTimeOut": 60,
+          "bluegreenEnable": false,
+          "kpconfigInfo": {
+            "serviceName": "hpts-aisvc",
+            "profile": "orchestration-port-client-prod",
+            "label": "master",
+            "passEncryptFlag": false,
+            "configRefreshFlag": true,
+            "releaseComments": "Comments about PROD release.",
+            "configJSONCredentialsID": "KPCONFIGHPTSAICREDSPROD"
+          },
+          "skipSecretCreation": {
+            "kpConfig": false,
+            "azServices": false
+          }
+        },
+        "dr": {
+          "subscriptionId": "kp-azure-prod-03",
+          "resourceGroup": "kp-rg-cpe-aks-wcus-prod03-01",
+          "clusterName": "kp-cpe-aks-wcus-prod03-01",
+          "namespace": "kp-hpts-aks-aisvc-prod",
+          "tlscertupload": false,
+          "deleteResources": true,
+          "bluegreenValidationTimeOut": 60,
+          "certsUploadTimeOut": 60,
+          "bluegreenEnable": false,
+          "kpconfigInfo": {
+            "serviceName": "hpts-aisvc",
+            "profile": "orchestration-port-client-dr",
+            "label": "master",
+            "passEncryptFlag": false,
+            "configRefreshFlag": true,
+            "releaseComments": "Comments about dr release.",
+            "configJSONCredentialsID": "KPCONFIGHPTSAICREDSPROD"
+          },
+          "skipSecretCreation": {
+            "kpConfig": false,
+            "azServices": false
+          }
+        }
+      }
+    }
+  }
+}

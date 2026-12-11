@@ -1,0 +1,241 @@
+Tier,Election Period,Tier Notes,Eligibility,Effective Date,Verification,Specific Election Period Notes
+0,Reminders,"Start at the top of the hierarchy and 
+move down the hierarchy in order of 
+each tier. 
+? Consider the effective date requested 
+by the member. 
+? During AEP, use AEP if the member is 
+requesting a 01/01 effective date. 
+Consider another election period if 
+they are requesting a different 
+effective date. 
+? Only Group SEP allows for a 
+retroactive enrollment date (with 
+presence of group stamp). 
+This is not a comprehensive list of election periods. Please refer to Searchlight for additional election period information. ",,,,
+1,"IEP for Part D 
+(E - NEW) ",,"Month of member’s initial Part D entitlement, 3 months 
+prior, and 3 months after. 
+Receipt date (*) must fall into this 7-month timeframe. ","Routine, unless entitlement 
+dates are in the future ","Check entitlement 
+dates in MARx, or 
+member attestation. ","May not be 
+applicable when 
+entitlements have 
+been end-dated and 
+regained. Use initial 
+entitlements when 
+determining use. "
+1,"2nd IEP for 
+Part D 
+(F - MRD)",,"Month of member’s 65th birthday (or 25th month of 
+disability), the 3 months prior, and the 3 months after. 
+Receipt date (*) must fall into this 7-month timeframe. ","The month of their 65th 
+birthday or routine after 
+the month of their 65th 
+birthday. 
+Note: If DOB is on the 1st of the 
+month, entitlement starts the 
+month before their 65th birthday.","Check entitlement 
+dates in MARx. 
+Be vigilant of 
+member’s DOB and 
+when they first 
+received 
+entitlements. ","Member initially 
+received Parts A & B 
+entitlements early 
+due to disability. "
+1,"ICEP 
+(I - NEW)",,"Members who submit an enrollment for an MA or MAPD 
+plan with a receipt date (*) that falls between the 3 
+months prior to their delayed initial entitlement thru the 1 
+month after their delayed entitlement.","Routine, unless 
+entitlement date is in the 
+future","Check entitlement 
+dates in MARx, or 
+member attestation. ","Cannot be used to 
+enroll into a Cost 
+plan or Original 
+Medicare.
+Ensure the new 
+entitlement was not 
+end dated 
+and regained"
+2,"Medicare Advantage Open Enrollment 
+Period (MA OEP) ",,"NEW ENTITLEMENTS - 
+Members who have Parts A & B (at least one of 
+which is a new entitlement) and are currently 
+enrolled in MA or MA-PD plan during their 
+IEP/ICEP: 
+The 3 months after the start of their new 
+entitlement(s) to the 1 month after the start of 
+their new entitlement(s). 
+OLD ENTITLEMENTS - 
+Members currently in MA or MA-PD plan: 
+01/01 - 03/31 only",Routine,"Check member’s 
+current plan in 
+MARx. Verify plan 
+type using the MA 
+Contract Directory in 
+Training Hub. ","Can only be used 
+once per year. 
+Cannot be used for 
+individuals currently 
+in Original Medicare 
+or a Cost plan. 
+Utilize the job aids 
+and Decision Tree in 
+the Training Hub for 
+help. "
+3 - SEPs,"Group (EGHP) 
+(W - LEC) ","Use other election periods before 5-star SEP (if 
+available), which can be used once per year. ","Members entering, existing on, or ending coverage with 
+an employer or union-sponsored plan. 
+","-Member may choose eff. 
+date of up to 3 months 
+after KP receipt date. 
+-If a group stamp is 
+present, can qualify for an 
+eff. date up to 3 months 
+prior to KP receipt date. 
+-If member attests but date 
+is blank, use routine eff. 
+date.","EF sent in by group, 
+or member 
+attestation. 
+Can be used to 
+enroll onto DPA or 
+EGHP plans. 
+Check membership 
+system for existing 
+or ending group 
+membership. ","The only election 
+period that allows for 
+a retroactive eff. 
+date (note: not 
+available for DPA 
+enrollments). 
+May use if enrolling 
+on group sponsored 
+Doc Type. 
+? 2012 Connector 
+ARHE (Aon Hewitt) 
+? 2112 Connector TW 
+(Towers Watson) 
+? 2512 Connector KPR 
+(KP Retiree) "
+3,"Permanent 
+Move 
+(V – MOV or 
+INC) ","Use other election periods before 5-star SEP (if 
+available), which can be used once per year. ","Members who move out of the service area of their 
+current plan, including members released from 
+incarceration. Eligibility begins the month before the 
+move (if member gives KP advanced notice), the date of 
+the move, or upon disenrollment from their previous plan 
+for being Out of Area (OOA). 
+SEP continues for 2 full months following the month the 
+SEP began, OR 2 full months following the month of the 
+move (whichever is later). Please see DLP for more 
+details.","Eff. date must be date of 
+the move or after. Member 
+can select date up to 3 
+months from receipt date. ","Member attestation 
+Check MP to see if 
+member is in OOA/ 
+PBP tracking or if 
+tracking ended 
+within the last 2 
+months. ","If permanent move 
+date is in the future, 
+eff. date cannot be 
+prior to move date. 
+"
+3,"Gov’t 
+Declared 
+Emergency/ 
+Disaster 
+(S - DST) ","Use other election periods before 5-star SEP (if 
+available), which can be used once per year. ","Members who were unable to use an election period to 
+enroll in a Medicare plan due to a government-declared 
+emergency or disaster. 
+The member (or their healthcare decision maker) 
+reside(d) in a county for which FEMA declared an 
+emergency or major disaster. They are designated as 
+eligible to apply for individual or public level assistance. 
+They had another valid election period at the time of the 
+incident and did not make an election during that other 
+valid election period. ",Routine ,"Member attestation 
+For verbal attestations, 
+request proof of living 
+in an impacted area 
+and document this 
+request (per CMS 
+guidelines). However, 
+continue processing 
+using this SEP even if 
+we don’t receive proof. ",
+3,"CMS & StateInitiated 
+(U - DIF) ","Use other election periods before 5-star SEP (if 
+available), which can be used once per year. ","Members enrolled in a plan by CMS or their State. 
+Eligibility lasts for 3 months after current plan’s eff. date 
+or notification of coverage for current plan, whichever is 
+later. ",Routine ,Member attestation,
+3,"Gain, Loss, or 
+Change in 
+Dual/LIS 
+status 
+(U - MCD or 
+NLS)","Use other election periods before 5-star SEP (if 
+available), which can be used once per year. ","Members who gain, lose, or have a change in the level of 
+assistance they receive for Medicaid or LIS are eligible to 
+use U-SEP beginning within 3 months of the change, or 
+notification of the change, whichever is later. ",Routine ,"Check MARx for any 
+changes to 
+member’s Medicaid 
+or LIS status within 
+last 3 months, or 
+member attestation.","Utilize the job aid in 
+the Training Hub for 
+help."
+3,"5-star 
+(R - 5ST) ","Use other election periods before 5-star SEP (if 
+available), which can be used once per year. ","Member living in a region with a 5-star rated plan who 
+submits an enrollment with a receipt date between 
+December 8th and November 30th of the following year 
+and hasn’t used 5-star SEP yet during that period.",Routine ,"Verify member has 
+not used 5-star SEP 
+for that calendar 
+year in MARx. ","Among the 
+SEPs/Tier 3, use 5-
+star SEP (if 
+available) as a last 
+option. 
+5-star SEP not 
+available between 
+12/01-12/07 each 
+year. 
+"
+4,Annual Election Period (AEP) ,10/15 - 12/07 ,"Members who submit an enrollment with a receipt date 
+between 10/15 – 12/07. ",1-Jan,"Verify receipt date 
+and requested eff. 
+date match those of 
+AEP. ","If requested eff. date 
+is not 01/01, look for 
+another election 
+period. If eff. date is 
+not specified, call 
+member."
+5,"Open Enrollment Period for Institutionalized 
+Individuals (OEPI) ",,"Members moving into, residing in, or moving out 
+of a long-term care facility, including a skilled nursing 
+facility, rehab facility, psychiatric hospital, or long-term 
+care hospital. Eligibility begins when the member moves 
+into a long-term care facility and ends 2 full months after 
+the month the member moves out of the facility.",Routine,Member attestation ,"Can be used before 
+5-star SEP (if 
+available) if member 
+only has OEPI and 
+those SEPs 
+available."

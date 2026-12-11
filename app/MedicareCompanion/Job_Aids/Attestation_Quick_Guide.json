@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Attestation Quick Guide",
+    "last_update": "3.24.2026",
+    "purpose": "Use this guide to reference Medicare election period attestations and corresponding codes. If you don’t find the SEP code you’re looking for, check the SEP Reason Code Matrix in the Training Hub.",
+    "snp_routing_note": "*Denotes to route enrollment form to SNP unless Big Island, Northern CO, or NW.",
+    "columns": {
+      "attestation": "The exact member statement / attestation wording.",
+      "attestation_code": "The code entered in EEViewer for that attestation.",
+      "election_period_code": "The Medicare election period code that applies."
+    },
+    "markers": {
+      "oec": "True when the source attestation is tagged '[OEC]'; the tag is preserved verbatim in the 'attestation' text.",
+      "route_to_snp": "True when the attestation code carries a trailing '*'. Per the guide, route the enrollment form to SNP unless the member is in Big Island, Northern CO, or NW."
+    },
+    "fallback": "If the needed SEP code is not listed here, check the SEP Reason Code Matrix in the Training Hub."
+  },
+  "attestations": [
+    {
+      "attestation": "I am new to Medicare.",
+      "attestation_code": "NEW",
+      "election_period_code": "E, I",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I already have Hospital (Part A) and recently signed up for Medical (Part B). I want to join a Medicare Advantage Plan. [OEC]",
+      "attestation_code": "ICE",
+      "election_period_code": "I",
+      "oec": true,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I’m new to Medicare, and I was notified about getting Medicare after my Part A and/or Part B coverage started. [OEC]",
+      "attestation_code": "RET",
+      "election_period_code": "S",
+      "oec": true,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I am enrolled in a Medicare Advantage plan and want to make a change during the Medicare Advantage Open Enrollment Period (MA OEP).",
+      "attestation_code": "OEP",
+      "election_period_code": "M",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently moved outside of the service area for my current plan or I recently moved and this plan is a new option for me. I moved on (insert date).",
+      "attestation_code": "MOV",
+      "election_period_code": "V",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently was released from incarceration. I was released on (insert date).",
+      "attestation_code": "INC",
+      "election_period_code": "V",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently returned to the United States after living permanently outside of the U.S. I returned to the U.S. on (insert date).",
+      "attestation_code": "RUS",
+      "election_period_code": "V",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently obtained lawful presence status in the United States. I got this status on (insert date).",
+      "attestation_code": "LAW",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently had a change in my Medicaid (newly got Medicaid, had a change in level of Medicaid assistance, or lost Medicaid) on (insert date)*.",
+      "attestation_code": "MCD*",
+      "election_period_code": "U",
+      "oec": false,
+      "route_to_snp": true
+    },
+    {
+      "attestation": "I recently had a change in my Extra Help paying for Medicare prescription drug coverage (new got Extra Help, had a change in the level of Extra Help, or lost Extra Help) on (insert date).",
+      "attestation_code": "NLS",
+      "election_period_code": "U",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I live in a long-term care facility, like a nursing home or a rehabilitation hospital. [OEC]",
+      "attestation_code": "LT2",
+      "election_period_code": "T",
+      "oec": true,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I am moving into, live in, or recently moved out of a Long-Term Care Facility (for example, a nursing home or long-term care facility). I moved/will move into/out of the facility on (insert date).",
+      "attestation_code": "LTC",
+      "election_period_code": "T",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently left a PACE program on (insert date).",
+      "attestation_code": "PAC",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I recently involuntarily lost my creditable prescription drug coverage (coverage as good as Medicare’s). I lost my drug coverage on (insert date).",
+      "attestation_code": "LCC",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I am leaving employer or union coverage on (insert date).",
+      "attestation_code": "LEC",
+      "election_period_code": "W",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I belong to a pharmacy assistance program provided by my state.",
+      "attestation_code": "PAP",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "My plan is ending its contract with Medicare, or Medicare is ending its contract with my plan.",
+      "attestation_code": "EOC",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I was enrolled in a plan by Medicare (or my state) and I want to choose a different plan. My enrollment in that plan started on (insert date).",
+      "attestation_code": "DIF",
+      "election_period_code": "U",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I was enrolled in a Special Needs Plan (SNP) but I have lost the special needs qualification required to be in that plan. I was disenrolled from the SNP on (insert date)*.",
+      "attestation_code": "SNP*",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": true
+    },
+    {
+      "attestation": "I was affected by an emergency or a major disaster as declared by a Federal, state, or local government entity. One of the other statements here applied to me, but I was unable to make my enrollment because of the natural disaster.",
+      "attestation_code": "DST",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I lost my coverage because Medicare ended its contract with my plan. I got a letter from Medicare saying I could join another plan. [OEC]",
+      "attestation_code": "MYT",
+      "election_period_code": "S",
+      "oec": true,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I am in a plan that was recently taken over by the state because of financial issues. I want to switch to another plan.",
+      "attestation_code": "REC",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I am in a plan that’s had a star rating of less than 3 stars for the last 3 years. I want to join a plan with a star rating of 3 stars or higher.",
+      "attestation_code": "LPI",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I was enrolled in a plan based on misleading or incorrect information, or I was enrolled into a plan without my knowledge or consent.",
+      "attestation_code": "OTH",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I signed up for Part A (Hospital Insurance) or Part B (Medical Insurance) during a Special Enrollment Period I qualified for because of an exceptional circumstance. I want to join a Medicare Advantage Plan (with or without drug coverage).",
+      "attestation_code": "CSP (MA Only) DSP (MAPD)",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    },
+    {
+      "attestation": "I pay a premium for Part A and I signed up for Part B during the General Enrollment Period (January 1-March 31 each year). I want to join a Medicare Advantage Plan with drug coverage.",
+      "attestation_code": "PRE",
+      "election_period_code": "S",
+      "oec": false,
+      "route_to_snp": false
+    }
+  ]
+}

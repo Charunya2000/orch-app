@@ -1,0 +1,73 @@
+##### Configuration Template — Copy to config.properties and fill in your values #####
+
+### Core Services ###
+AZURE_OPENAI_API_KEY=your_azure_openai_api_key
+AZURE_OPENAI_ENDPOINT=https://your-openai-resource.openai.azure.com/
+AZURE_OPENAI_API_VERSION=your_api_version
+DEPLOYMENT_NAME_GEN=your_gpt_model_deployment_name
+DEPLOYMENT_NAME_O3=your_o3_model_deployment_name
+DEPLOYMENT_NAME_EMBED=your_embedding_model_deployment_name
+
+### MongoDB ###
+AZURE_COSMOS_STRING=mongodb://your-account:your-primary-key@your-account.mongo.cosmos.azure.com:10255/?ssl=true&replicaSet=globaldb
+COSMOS_DB_NAME=your_database_name
+
+### Azure Storage ###
+AZURE_BLOB_STRING=DefaultEndpointsProtocol=https;AccountName=your_storage_account;AccountKey=your_storage_key;EndpointSuffix=core.windows.net
+
+### JIRA / Bugtrack ###
+JIRA_TOKEN=your_jira_base64_token
+JIRA_BASE_URL=https://your-jira-instance.domain.com/rest/api/latest
+BUGTRACK_TOKEN=your_bugtrack_base64_token
+BUGTRACK_BASE_URL=https://your-bugtrack-instance.domain.com/rest/api/latest
+
+### GitHub Enterprise ###
+GITHUB_ENTERPRISE_TOKEN=ghp_your_github_personal_access_token
+GITHUB_ENTERPRISE_URL=https://your-github-enterprise.domain.com/api/v3
+
+### qTest ###
+QTEST_API_TOKEN=your_qtest_api_token
+QTEST_URL=https://your-tenant.qtestnet.com
+QTEST_PROJECT_ID=your_project_id
+
+### SharePoint (Optional) ###
+SHAREPOINT_CLIENTID=your_sharepoint_client_id
+SHAREPOINT_TENANTID=your_azure_tenant_id
+SHAREPOINT_THUMBPRINT=your_certificate_thumbprint
+SHAREPOINT_KEY=your_private_key_content
+SHAREPOINT_CERT=your_certificate_content
+SHAREPOINT_SITE_URL=https://your-tenant.sharepoint.com/sites/your-site-name
+
+### Azure Search (Optional) ###
+SEARCH_ENDPOINT=https://your-search-service.search.windows.net
+SEARCH_KEY=your_search_admin_key
+
+### Application Secrets ###
+FAST_SECRET_KEY=generate_with_openssl_rand_hex_32
+FLASK_SECRET_KEY=generate_with_openssl_rand_hex_32
+
+### Optional: Oracle / EPDM / Other Enterprise Systems ###
+# ORACLE_DB_USERNAME=your_oracle_username
+# ORACLE_DB_PASSWORD=your_oracle_password
+# ORACLE_DB_HOST=your_oracle_host
+# ORACLE_DB_PORT=your_oracle_port
+# ORACLE_DB_SERVICENAME=your_oracle_service_name
+
+# EPDM_USERNAME=your_epdm_username
+# EPDM_PASSWORD=your_epdm_password
+# EPDM_DATABASE=your_epdm_database
+# EPDM_SERVER=your_epdm_server
+
+### Optional: ServiceNow / Other MCP Servers ###
+# SERVICENOW_API_KEY=your_servicenow_api_key
+# SERVICENOW_INSTANCE=your-instance.service-now.com
+# CONFLUENCE_TOKEN=your_confluence_token
+# CONFLUENCE_BASE_URL=https://your-confluence.domain.com
+
+#######################################################################################
+# INSTRUCTIONS:
+# 1. Copy this file to config.properties in the same directory
+# 2. Replace all placeholder values with your actual credentials
+# 3. Never commit config.properties to version control (it's in .gitignore)
+# 4. Generate secrets with: openssl rand -hex 32
+#######################################################################################

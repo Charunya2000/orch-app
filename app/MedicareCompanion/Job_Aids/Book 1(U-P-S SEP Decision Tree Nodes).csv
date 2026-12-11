@@ -1,0 +1,88 @@
+node_id,node_type,label,question,notes
+1,Decision,,"Did the member attest to a 
+Loss of SNP?",
+2,Decision,,"Is the member currently active 
+on a KP SNP product?",
+3,Decision,,"Was the member terminated from 
+a KP SNP product 
+within the last 3 months?","member terminated from 
+a KP SNP product 
+within the last 3 months?
+Members termed from SNP get 3 full months to use S-SEP for 
+Loss of SNP
+? Full months are counted from the 1st of the month. 
+? If change occurs after the 1st, member gets the rest of 
+that month plus the following 3 full months to qualify for 
+this SEP.
+Examples:
+? For loss of SNP on 01/01, the 3 full month window is 
+01/01 - 03/31
+Jan + Feb + Mar
+? For loss of SNP on 01/02, the 3 full month window is 
+01/02 - 04/30
+Jan + Feb + Mar + Apr
+"
+4,Decision,,"Was “Loss of SNP” 
+the termination reason?",
+5,Decision,,Is the member in SNP tracking?,
+6,Decision,,Did the member attest to MCD?,
+7,Decision,,"Did the member provide an 
+attestation date?",
+8,Decision,,"Is the date provided within 
+the last 3 months?","An individual may make 
+an election using this 
+SEP within 3 months of 
+any of these changes 
+noted, or notification of 
+such change, whichever 
+is later."
+9,Outcome,"Member is eligible
+for S-SEP for Loss of SNP","Member is eligible
+for S-SEP for Loss of SNP",
+10,Decision,,"Is the Loss of SNP date
+within the last 3 months?","Members termed from SNP get 3 full months to use S-SEP for 
+Loss of SNP
+? Full months are counted from the 1st of the month. 
+? If change occurs after the 1st, member gets the rest of 
+that month plus the following 3 full months to qualify for 
+this SEP.
+Examples:
+? For loss of SNP on 01/01, the 3 full month window is 
+01/01 - 03/31
+Jan + Feb + Mar
+? For loss of SNP on 01/02, the 3 full month window is 
+01/02 - 04/30
+Jan + Feb + Mar + Apr"
+11,Decision,,"Is the Loss of SNP date 
+more than 6 months in the future 
+from the receipt date?",
+12,Decision,,"Does the member have (or did they recently 
+have) a Dual or LIS eligible status?","Answer “Yes” if member 
+attested to having, or 
+had a verifiable change 
+to, Medicaid or Extra 
+Help."
+13,Decision,,"Does MARx show the member gained, lost, or 
+had a change in their Dual or LIS eligibility 
+in the last 3 months?","Members with a gain, loss, or change in Dual Eligibility or LIS 
+get 3 full months to use U-SEP
+? Full months are counted from the 1st of the month. 
+? If change occurs after the 1st, member gets the rest of that 
+month plus the following 3 full months to qualify for this 
+SEP.
+Examples:
+? For a gain, loss, or change on 07/01, the 3 full month 
+window is: 
+07/01 - 09/30
+Jul + Aug + Sep
+? For a gain, loss, or change on 07/02, the 3 full month 
+window is: 
+07/02 - 10/31
+Jul + Aug + Sep + Oct
+"
+14,Outcome,"Member is eligible
+for U-SEP","Member is eligible
+for U-SEP",
+15,Outcome,"Member is NOT eligible for 
+U-SEP or S-SEP.","Determine if member qualifies for 
+P-SEP or find another SEP.",

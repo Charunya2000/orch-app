@@ -1,0 +1,1753 @@
+{
+  "meta": {
+    "name": "MA OEP Decision Tree",
+    "description": "Decision graph for determining MA OEP eligibility. Start at 'root_node' and, at each decision node, answer its Yes/No 'question' using the member's data, then follow the matching entry under 'branches' to the next node. Stop when you reach a node of type 'outcome'; its 'outcome' field states the result and its 'label'/'notes' explain the reasoning.",
+    "subject": "MA OEP",
+    "root_node": "1",
+    "conditions": [
+      "Yes",
+      "No"
+    ],
+    "node_types": {
+      "decision": "Ask the Yes/No question, then follow the branch.",
+      "outcome": "Terminal result; read 'outcome', 'label', and 'notes'."
+    },
+    "outcome_values": {
+      "eligible": "Member qualifies (see the outcome 'label' for the specific MA OEP and 'notes' for scope).",
+      "not_eligible": "Member does not qualify; 'label'/'notes' suggest next steps."
+    },
+    "external_data": {
+      "ma_contract_directory": {
+        "file": "MA_Contract_Directory.json",
+        "used_by_nodes": [
+          "9"
+        ],
+        "purpose": "Some decision nodes ask whether the member's current plan is highlighted green in the MA Contract Directory. Resolve those by matching the member's contract number to 'Contract Number' and reading 'Highlight' (green -> Yes, red or missing -> No)."
+      }
+    }
+  },
+  "nodes": {
+    "1": {
+      "node_id": "1",
+      "node_type": "decision",
+      "label": "Evaluate Tier 1.",
+      "question": "Is the member eligible for a Tier 1 Election Period?",
+      "notes": "For more information, review Tier 1 Election Periods ICEP, IEP for Part D, and 2nd IEP for Part D in Searchlight.",
+      "branches": {
+        "Yes": {
+          "to_node": "13",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        },
+        "No": {
+          "to_node": "2",
+          "to_node_type": "decision",
+          "to_label": "Check the Receipt Date.",
+          "to_outcome": null
+        }
+      }
+    },
+    "2": {
+      "node_id": "2",
+      "node_type": "decision",
+      "label": "Check the Receipt Date.",
+      "question": "Does the receipt date fall between January 1 – March 31?",
+      "notes": "",
+      "branches": {
+        "Yes": {
+          "to_node": "3",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "4",
+          "to_node_type": "decision",
+          "to_label": "Does the member have both A and B entitlements?",
+          "to_outcome": null
+        }
+      }
+    },
+    "3": {
+      "node_id": "3",
+      "node_type": "decision",
+      "label": "Check current plan in MARx.",
+      "question": "Does MARx show the member is currently enrolled on a contract?",
+      "notes": "",
+      "branches": {
+        "Yes": {
+          "to_node": "9",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "17",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "4": {
+      "node_id": "4",
+      "node_type": "decision",
+      "label": "Does the member have both A and B entitlements?",
+      "question": "Does the member have both A and B entitlements?",
+      "notes": "",
+      "branches": {
+        "Yes": {
+          "to_node": "5",
+          "to_node_type": "decision",
+          "to_label": "Check the Receipt Date.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "14",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "5": {
+      "node_id": "5",
+      "node_type": "decision",
+      "label": "Check the Receipt Date.",
+      "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+      "notes": "Example: Barabara received Part B entitlements 9/1 and used IEP to enroll in an MA plan that month. Now, she'd like to enroll in a different MA plan and submitted an EF received on 11/29. Barbara might qualify for MA OEP because the EF was received within 2 months of gaining entitlements. (Eligibility timeframe sept - Nov, receipt date of 11/29, effective date of 12/1)",
+      "branches": {
+        "Yes": {
+          "to_node": "6",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "15",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "6": {
+      "node_id": "6",
+      "node_type": "decision",
+      "label": "Check current plan in MARx.",
+      "question": "Is the member currently enrolled on a KP contract?",
+      "notes": "",
+      "branches": {
+        "Yes": {
+          "to_node": "7",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "8",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        }
+      }
+    },
+    "7": {
+      "node_id": "7",
+      "node_type": "decision",
+      "label": "Check current plan in MARx.",
+      "question": "Was IEP/ICEP used to enroll member in the current plan?",
+      "notes": "Find tab > MBI hyperlink > Enrollment tab > contract hyperlink",
+      "branches": {
+        "Yes": {
+          "to_node": "9",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "16",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "8": {
+      "node_id": "8",
+      "node_type": "decision",
+      "label": "Check current plan in MARx.",
+      "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+      "notes": "On the eligibility tab, compare the newest entitlement start date to the current plan's start date. In this example, we can assume the previous plan used IEP to enroll the member. (the image shows three tables. 1. a table titled Enrollment Information for 07/10/2023 and data Contract: H0543, PBP: 193, Plan Type Code & Description: 02 - HMOPOS, Start: 06/01/2023, End: null, Drug Plan: Y. Table 2. is titled Entitlement information with two rows. First row: Part: A, Start: 05/01/2023, End: null, Option: E, second row: Part: B, Start: 05/01/2023, End: null, Option: Y. Third table is titled Eligibility Information with one row that says Part: D, Start: 05/01/2023, End: null.",
+      "branches": {
+        "Yes": {
+          "to_node": "9",
+          "to_node_type": "decision",
+          "to_label": "Check current plan in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "16",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "9": {
+      "node_id": "9",
+      "node_type": "decision",
+      "label": "Check current plan in MARx.",
+      "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+      "notes": "If the plan is highlighted in RED or is not listed, choose \"No.\"",
+      "evaluate_with": {
+        "source": "MA_Contract_Directory.json",
+        "member_field": "current_contract_number",
+        "directory_field": "Contract Number",
+        "resolution": {
+          "green": "Yes",
+          "red": "No",
+          "not_listed": "No"
+        },
+        "instructions": "Take the member's current plan contract number from MARx, look it up in MA_Contract_Directory.json by 'Contract Number'. If the matching row's 'Highlight' is 'green', answer Yes. If it is 'red', or the contract number is not present in the directory, answer No."
+      },
+      "branches": {
+        "Yes": {
+          "to_node": "10",
+          "to_node_type": "decision",
+          "to_label": "Check Election Type Code Usage in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "17",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "10": {
+      "node_id": "10",
+      "node_type": "decision",
+      "label": "Check Election Type Code Usage in MARx.",
+      "question": "Has MA OEP been used within the current calendar year?",
+      "notes": "Look at the bottom of the MARx Eligibility Screen to find the Election Type Code Usage section. (a screenshot example says Election Type Code Usage: There is no MA-OEP and QTR LIS SEP information for the beneficiary)",
+      "branches": {
+        "Yes": {
+          "to_node": "11",
+          "to_node_type": "decision",
+          "to_label": "Check Election Type Code Usage in MARx.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "12",
+          "to_node_type": "decision",
+          "to_label": "Evaluate Effective Date.",
+          "to_outcome": null
+        }
+      }
+    },
+    "11": {
+      "node_id": "11",
+      "node_type": "decision",
+      "label": "Check Election Type Code Usage in MARx.",
+      "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+      "notes": "MA OEP can be used multiple times in the current calendar month so long as you are using it before the effective date of a pending enrollment or disenrollment.",
+      "branches": {
+        "Yes": {
+          "to_node": "12",
+          "to_node_type": "decision",
+          "to_label": "Evaluate Effective Date.",
+          "to_outcome": null
+        },
+        "No": {
+          "to_node": "19",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "12": {
+      "node_id": "12",
+      "node_type": "decision",
+      "label": "Evaluate Effective Date.",
+      "question": "Will the member receive a Routine Effective Date?",
+      "notes": "",
+      "branches": {
+        "Yes": {
+          "to_node": "21",
+          "to_node_type": "outcome",
+          "to_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+          "to_outcome": "eligible"
+        },
+        "No": {
+          "to_node": "20",
+          "to_node_type": "outcome",
+          "to_label": "Member is not eligible for MA OEP",
+          "to_outcome": "not_eligible"
+        }
+      }
+    },
+    "13": {
+      "node_id": "13",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Use Tier 1 instead of MA OEP",
+      "outcome": "not_eligible"
+    },
+    "14": {
+      "node_id": "14",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Member must be within one of the MA OEP Election Period Timelines. Member must be enrolled in parts A & B to use MA OEP for a new entitlement. Find another valid SEP.",
+      "outcome": "not_eligible"
+    },
+    "15": {
+      "node_id": "15",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Member must be within one of the MA OEP Election Period Timelines. Find another valid SEP.",
+      "outcome": "not_eligible"
+    },
+    "16": {
+      "node_id": "16",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Member is not eligible for MA OEP. Find another SEP that is valid.",
+      "outcome": "not_eligible"
+    },
+    "17": {
+      "node_id": "17",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid.",
+      "outcome": "not_eligible"
+    },
+    "18": {
+      "node_id": "18",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Members can only use MA OEP to enroll on Medicare Advantage plans or Original Medicare with or without Part D. Find another SEP that is valid.",
+      "outcome": "not_eligible"
+    },
+    "19": {
+      "node_id": "19",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "Member cannot use MA OEP again this year. Find another SEP that is valid.",
+      "outcome": "not_eligible"
+    },
+    "20": {
+      "node_id": "20",
+      "node_type": "outcome",
+      "label": "Member is not eligible for MA OEP",
+      "question": "",
+      "notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.",
+      "outcome": "not_eligible"
+    },
+    "21": {
+      "node_id": "21",
+      "node_type": "outcome",
+      "label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "question": "",
+      "notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome": "eligible"
+    }
+  },
+  "flattened_paths": [
+    {
+      "path_id": 1,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "13",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Use Tier 1 instead of MA OEP"
+    },
+    {
+      "path_id": 2,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "21",
+      "outcome": "eligible",
+      "outcome_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome_notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan."
+    },
+    {
+      "path_id": 3,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "20",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP."
+    },
+    {
+      "path_id": 4,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "19",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member cannot use MA OEP again this year. Find another SEP that is valid."
+    },
+    {
+      "path_id": 5,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "21",
+      "outcome": "eligible",
+      "outcome_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome_notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan."
+    },
+    {
+      "path_id": 6,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "20",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP."
+    },
+    {
+      "path_id": 7,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "No",
+          "uses_contract_directory": true
+        }
+      ],
+      "outcome_node": "17",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid."
+    },
+    {
+      "path_id": 8,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "3",
+          "label": "Check current plan in MARx.",
+          "question": "Does MARx show the member is currently enrolled on a contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "17",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid."
+    },
+    {
+      "path_id": 9,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "21",
+      "outcome": "eligible",
+      "outcome_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome_notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan."
+    },
+    {
+      "path_id": 10,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "20",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP."
+    },
+    {
+      "path_id": 11,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "19",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member cannot use MA OEP again this year. Find another SEP that is valid."
+    },
+    {
+      "path_id": 12,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "21",
+      "outcome": "eligible",
+      "outcome_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome_notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan."
+    },
+    {
+      "path_id": 13,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "20",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP."
+    },
+    {
+      "path_id": 14,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "No",
+          "uses_contract_directory": true
+        }
+      ],
+      "outcome_node": "17",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid."
+    },
+    {
+      "path_id": 15,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "7",
+          "label": "Check current plan in MARx.",
+          "question": "Was IEP/ICEP used to enroll member in the current plan?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "16",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member is not eligible for MA OEP. Find another SEP that is valid."
+    },
+    {
+      "path_id": 16,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "21",
+      "outcome": "eligible",
+      "outcome_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome_notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan."
+    },
+    {
+      "path_id": 17,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "20",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP."
+    },
+    {
+      "path_id": 18,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "11",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "19",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member cannot use MA OEP again this year. Find another SEP that is valid."
+    },
+    {
+      "path_id": 19,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "21",
+      "outcome": "eligible",
+      "outcome_label": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.",
+      "outcome_notes": "Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan."
+    },
+    {
+      "path_id": 20,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "Yes",
+          "uses_contract_directory": true
+        },
+        {
+          "node": "10",
+          "label": "Check Election Type Code Usage in MARx.",
+          "question": "Has MA OEP been used within the current calendar year?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "12",
+          "label": "Evaluate Effective Date.",
+          "question": "Will the member receive a Routine Effective Date?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "20",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP."
+    },
+    {
+      "path_id": 21,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "9",
+          "label": "Check current plan in MARx.",
+          "question": "Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green?",
+          "answer": "No",
+          "uses_contract_directory": true
+        }
+      ],
+      "outcome_node": "17",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid."
+    },
+    {
+      "path_id": 22,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "6",
+          "label": "Check current plan in MARx.",
+          "question": "Is the member currently enrolled on a KP contract?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "8",
+          "label": "Check current plan in MARx.",
+          "question": "Could IEP/ICEP have been used to enroll member in the current plan?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "16",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member is not eligible for MA OEP. Find another SEP that is valid."
+    },
+    {
+      "path_id": 23,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "Yes",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "5",
+          "label": "Check the Receipt Date.",
+          "question": "Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "15",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member must be within one of the MA OEP Election Period Timelines. Find another valid SEP."
+    },
+    {
+      "path_id": 24,
+      "steps": [
+        {
+          "node": "1",
+          "label": "Evaluate Tier 1.",
+          "question": "Is the member eligible for a Tier 1 Election Period?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "2",
+          "label": "Check the Receipt Date.",
+          "question": "Does the receipt date fall between January 1 – March 31?",
+          "answer": "No",
+          "uses_contract_directory": false
+        },
+        {
+          "node": "4",
+          "label": "Does the member have both A and B entitlements?",
+          "question": "Does the member have both A and B entitlements?",
+          "answer": "No",
+          "uses_contract_directory": false
+        }
+      ],
+      "outcome_node": "14",
+      "outcome": "not_eligible",
+      "outcome_label": "Member is not eligible for MA OEP",
+      "outcome_notes": "Member must be within one of the MA OEP Election Period Timelines. Member must be enrolled in parts A & B to use MA OEP for a new entitlement. Find another valid SEP."
+    }
+  ]
+}

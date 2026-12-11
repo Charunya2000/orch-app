@@ -1,0 +1,5528 @@
+[
+  {
+    "Contract Number": "H9411",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9185",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5272",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8421",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3146",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6399",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4982",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2056",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9314",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4835",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8597",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3748",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9771",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3239",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3288",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5793",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1609",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5302",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1109",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3928",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3597",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3152",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/1993",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3312",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "10/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7149",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3959",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3931",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "11/01/1985",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4523",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8332",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0523",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5593",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3192",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0628",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8649",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5522",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5521",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R6694",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2541",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5852",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2035",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9068",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4402",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3274",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9917",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6832",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8832",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5472",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4961",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3815",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3443",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9686",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5296",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7074",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3810",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2322",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3219",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5969",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0542",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9306",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4517",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2004",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6652",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9690",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6765",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4490",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9909",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9968",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6891",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4232",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7779",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2775",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2816",
+    "Organization Type": "PFFS",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6378",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2564",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8212",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5361",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6341",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9219",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9065",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8552",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4704",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5854",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2836",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8432",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4036",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2441",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R5941",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0629",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1607",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4909",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2386",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4939",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5619",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0321",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9630",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1587",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1742",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8764",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6874",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1993",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7619",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2017",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5995",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3814",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7006",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6743",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3664",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2918",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0738",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6988",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4931",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5843",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2235",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2230",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2261",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9572",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2461",
+    "Organization Type": "1876 Cost",
+    "Contract Effective Date": "01/01/1999",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5959",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9323",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8573",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9317",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8171",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0816",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4518",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5883",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3557",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4152",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0104",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5434",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3777",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3449",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/1995",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3404",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9147",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5422",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0544",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/2003",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4161",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4471",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1302",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1350",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0870",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8003",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7063",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7917",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9438",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2016",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5080",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6868",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7980",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6851",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7855",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2108",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2001",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2752",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3949",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/1992",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9725",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0354",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "12/01/1992",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8982",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4158",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0908",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0724",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2032",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5590",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4906",
+    "Organization Type": "HCPP - 1833 Cost",
+    "Contract Effective Date": "05/01/1999",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4937",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2819",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0504",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2221",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3923",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3388",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1234",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5938",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5622",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "R5342",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0421",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0755",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "12/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8768",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0710",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3418",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R7444",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8211",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R3444",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3256",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5322",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2292",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1889",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1278",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R2604",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5008",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R0759",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1659",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5435",
+    "Organization Type": "PFFS",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "R6801",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2406",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/2001",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2624",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9808",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5610",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2006",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8854",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7379",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0342",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5273",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6846",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1019",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/1998",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8390",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6396",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4461",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1998",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1357",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2012",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1518",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4393",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5042",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4661",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7512",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8121",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2853",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5405",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3329",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8096",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5649",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7670",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9904",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0028",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6170",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6474",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4142",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9360",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0571",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/1994",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1189",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7607",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6796",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8010",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5141",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2085",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1486",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2225",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1947",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2034",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5212",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5629",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5447",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9826",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4733",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6248",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5826",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2628",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7093",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3655",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "10/01/1994",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5085",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2017",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3755",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9525",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9289",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6342",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2016",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8777",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1310",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3991",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2021",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7366",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2022",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3276",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3528",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4556",
+    "Organization Type": "HCPP - 1833 Cost",
+    "Contract Effective Date": "01/01/1992",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5119",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3499",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6348",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0029",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1608",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1206",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7301",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5325",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2663",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "11/01/1995",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4711",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1610",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1692",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2942",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5928",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8769",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5264",
+    "Organization Type": "1876 Cost",
+    "Contract Effective Date": "01/01/1999",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9096",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5608",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7199",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9884",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9888",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6586",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7397",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4808",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0413",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5453",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2686",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7471",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4348",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5718",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7766",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7355",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9802",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2845",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6018",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7028",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9231",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6813",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4473",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8917",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3080",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8173",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7147",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1290",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5397",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7151",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2041",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9977",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9700",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5299",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2526",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2697",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2923",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6852",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3041",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7605",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7993",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6994",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8492",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4140",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6545",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8320",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3407",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3942",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3347",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6776",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2222",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6368",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5528",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0440",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7617",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7027",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6200",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2610",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3551",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2694",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1280",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7524",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3335",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3351",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1990",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2219",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9001",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "04/01/1980",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8928",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6596",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1693",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6130",
+    "Organization Type": "MSA",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9431",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1035",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "11/01/1985",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1043",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5124",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6231",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5427",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6517",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3563",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5932",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2064",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3954",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/1994",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3924",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9412",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8093",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3979",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8554",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8133",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3706",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4869",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1526",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1228",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2020",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7511",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7598",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6078",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0034",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4193",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2218",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1416",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3832",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8481",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9706",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1666",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2354",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "04/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8634",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3822",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0107",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3251",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "11/01/1993",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5587",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1099",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "04/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5991",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3330",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/1987",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3561",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6815",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5439",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0351",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/1992",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0562",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "10/01/1992",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2737",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8578",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9207",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5859",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3359",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/1994",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5989",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1722",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9678",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0885",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4694",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3447",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6309",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4882",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2462",
+    "Organization Type": "1876 Cost",
+    "Contract Effective Date": "01/01/1999",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2422",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0672",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4513",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/2001",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4407",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7849",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7787",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9460",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7020",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0439",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5410",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5431",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6081",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8166",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7710",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3957",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/1995",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6224",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3916",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2003",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5106",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4346",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6453",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2425",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1664",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2960",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "10/01/1995",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5934",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9649",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2021",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1225",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3890",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8298",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6541",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2022",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7296",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1980",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2022",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9986",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1468",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4329",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5525",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1396",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0783",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4141",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1951",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/1994",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3533",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7284",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0292",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2463",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5178",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5216",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R1532",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R7220",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R4182",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R0110",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8145",
+    "Organization Type": "PFFS",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "R5826",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R5361",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0473",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5970",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2029",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8908",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0963",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5377",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2486",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1036",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4623",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6622",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2875",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3517",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7220",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7389",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8879",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3384",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/1998",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5526",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "X0001",
+    "Organization Type": "LI NET Sponsor",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8547",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1671",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5496",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2237",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3362",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3344",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3331",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2368",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2020",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0424",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4919",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9830",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2010",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8655",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3473",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1239",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9592",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6887",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3084",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6959",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2417",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8894",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1339",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4545",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2172",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5050",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1989",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0630",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1170",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9003",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "04/01/1980",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2704",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8794",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1230",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0524",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/1987",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3138",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2392",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4057",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3962",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3952",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1993",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8048",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0332",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1544",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6566",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5993",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4286",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6351",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3493",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5493",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0016",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4999",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6941",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1500",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6551",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2010",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2936",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2185",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3918",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1224",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6147",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0363",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1644",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9590",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7557",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9942",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8457",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5374",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3321",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1248",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5117",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9998",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2010",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6371",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2010",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9811",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8189",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1372",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1365",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5591",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0777",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1611",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3536",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3613",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6322",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5577",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2458",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8889",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6154",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2450",
+    "Organization Type": "1876 Cost",
+    "Contract Effective Date": "01/01/1990",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5256",
+    "Organization Type": "1876 Cost",
+    "Contract Effective Date": "02/01/1996",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1651",
+    "Organization Type": "1876 Cost",
+    "Contract Effective Date": "02/01/1996",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4497",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6723",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0302",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7115",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5580",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4074",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0809",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6971",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5779",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7435",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2117",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5475",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2011",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0423",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5822",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8614",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2022",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6316",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4004",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4003",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2001",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7522",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8845",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5810",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3038",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2715",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3093",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1799",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5926",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2478",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9955",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8176",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7678",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6515",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5628",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5823",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0112",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1846",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3828",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6910",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9827",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3668",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9252",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5037",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9615",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3305",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "11/01/1985",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8811",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9485",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6847",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3919",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2005",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5209",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1395",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1215",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2223",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7635",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2126",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4185",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2021",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5215",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1181",
+    "Organization Type": "MSA",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5644",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4647",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4868",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5599",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6202",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4172",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1622",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7195",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6334",
+    "Organization Type": "HCPP - 1833 Cost",
+    "Contract Effective Date": "01/01/1987",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3727",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3708",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5403",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9468",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1188",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5594",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7501",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5433",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3933",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3113",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0105",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4326",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2397",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2882",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2018",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1904",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2007",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0216",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8992",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7003",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4256",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6700",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6059",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0235",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2021",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0390",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2012",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4714",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4105",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2005",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7469",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2020",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2318",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9564",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0934",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4754",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3864",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8261",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3653",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "02/01/1995",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5232",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1619",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3124",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1347",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8947",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2915",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3925",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2007",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4544",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1961",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3419",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8797",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4527",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9266",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3917",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2004",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3284",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1045",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2002",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3204",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "04/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7831",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2022",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2416",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2926",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4875",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2320",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8379",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4203",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4053",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2016",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3467",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5945",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7239",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7680",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3809",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5007",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9047",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "12/01/1985",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3800",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4444",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7275",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9191",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4439",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4093",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4054",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8067",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6345",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3291",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5420",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3909",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2002",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5262",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9834",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3817",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6237",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4605",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5009",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1997",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1304",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1969",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9052",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2021",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3522",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2020",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5167",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9842",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2016",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3811",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8051",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5734",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6019",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8967",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8385",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1787",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3186",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7620",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4045",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5692",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8181",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3170",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1822",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5943",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0976",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5425",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5244",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4026",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0978",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8902",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8142",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3048",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5211",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2002",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4538",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4739",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4506",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/2001",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1994",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3322",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5902",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2937",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5978",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0819",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4235",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5992",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4371",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2224",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2992",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2011",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2563",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4499",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2941",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2007",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2384",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2020",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0477",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5386",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2001",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5652",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "09/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2400",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2293",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5471",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4091",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8424",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0982",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2419",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5703",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9042",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6529",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1533",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "12/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8082",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7059",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3660",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/1996",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3430",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2009",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9387",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6550",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5190",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0062",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5294",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5406",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9616",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6759",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2023",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1032",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2000",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5015",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2835",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2016",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3672",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2109",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4118",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8604",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5213",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2004",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4305",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "06/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0613",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2003",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6079",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2014",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8800",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7777",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2174",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3908",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1312",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "05/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6251",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H5538",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9179",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4005",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5774",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4676",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7262",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2017",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1119",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9907",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2256",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/1994",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8330",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5314",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6537",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4445",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0543",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "06/01/1985",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2962",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6142",
+    "Organization Type": "HCPP - 1833 Cost",
+    "Contract Effective Date": "02/01/1983",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "90091",
+    "Organization Type": "HCPP - 1833 Cost",
+    "Contract Effective Date": "02/01/1974",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1285",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4514",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/2002",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3868",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2247",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1537",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "R3175",
+    "Organization Type": "Regional CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2385",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0294",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6824",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2509",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0764",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4610",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2272",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2023",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3387",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1999",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3379",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/1997",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2445",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2025",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7464",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2802",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "10/01/1985",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0432",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4604",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4032",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5253",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "08/01/1995",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0169",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3794",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6595",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0251",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2220",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4279",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2012",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7123",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5533",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2006",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3907",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2001",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3127",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9699",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6158",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4213",
+    "Organization Type": "PFFS",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1360",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0624",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0609",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3805",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/1986",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6706",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2226",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "03/01/2004",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7114",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7656",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2630",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5163",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9489",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6898",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1714",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2002",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6188",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7660",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3060",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "09/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H2168",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9066",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5380",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H4227",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0154",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/1998",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5549",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2007",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2815",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "08/01/2008",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7725",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "11/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H7233",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6787",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2015",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0839",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2013",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H8099",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "04/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3259",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9623",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6425",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "02/01/2019",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H6317",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1917",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H1219",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "07/01/2025",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H0270",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9730",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2013",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3975",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8711",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4537",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5965",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2491",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2009",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9916",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1914",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4073",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0913",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7323",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5087",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0712",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "05/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0111",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1112",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "07/01/2005",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1862",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9364",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0074",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7518",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2162",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2020",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4847",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2019",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H7326",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2018",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0174",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2016",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8095",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5900",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2022",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1423",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H8849",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0907",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H3240",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2008",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2687",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H5828",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H2593",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2010",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1894",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2014",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H1212",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H0725",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "03/01/2026",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H3740",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "10/01/2024",
+    "Highlight": "red"
+  },
+  {
+    "Contract Number": "H9153",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2017",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H9326",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2026",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4624",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2021",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H6876",
+    "Organization Type": "Local CCP",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "green"
+  },
+  {
+    "Contract Number": "H4626",
+    "Organization Type": "National PACE",
+    "Contract Effective Date": "01/01/2024",
+    "Highlight": "red"
+  }
+]

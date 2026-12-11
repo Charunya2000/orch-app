@@ -1,0 +1,111 @@
+replicaCount: 3
+name: aiasstsvc
+labels:
+  #----App owner NUID----
+  app.kubernetes.io/managed-by-NUID: P168817
+
+image:
+  repository: aiasstsvc
+  tag: 0.1.1
+  pullPolicy: Always
+  labels:
+    app: frontend-or-api
+  containerPort: 8080
+
+env:
+  - name: KPCONFIG_URI
+    valueFrom:
+      secretKeyRef:
+        name: aiasstsvc
+        key: KPCONFIG_URI
+  - name: KPCONFIG_USER
+    valueFrom:
+      secretKeyRef:
+        name: aiasstsvc
+        key: KPCONFIG_USER
+  - name: KPCONFIG_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        name: aiasstsvc
+        key: KPCONFIG_PASSWORD
+  - name: KPCONFIG_ACCESSTOKEN
+    valueFrom:
+      secretKeyRef:
+        name: aiasstsvc
+        key: KPCONFIG_ACCESSTOKEN
+  - name: KPCONFIG_NAME
+    value: "hpts-aisvc"
+  - name: KPCONFIG_PROFILE
+    value: "orchestration-port-client-dr"
+  - name: KPCONFIG_LABEL
+    value: "master"
+  - name: LOG_LEVEL
+    value: "debug"
+
+
+livenessProbe:
+  enabled: true
+  httpGet:
+    path: /livenessprobe
+    port: 8080
+  initialDelaySeconds: 60
+  periodSeconds: 60
+  timeout: 10
+readinessProbe:
+  enabled: true
+  httpGet:
+    path: /health
+    port: 8080
+  initialDelaySeconds: 60
+  periodSeconds: 60
+  timeout: 10
+
+
+configmap:
+  enabled: false
+
+
+resources:
+  limits:
+    cpu: "1"
+    memory: 2Gi
+  requests:
+    cpu: "1"
+    memory: 2Gi
+
+service:
+  port: 80
+  targetPort: 8080
+
+
+virtualServer:
+  enabled: true
+  vss:
+    - host: prod-aiasstsvc-bff-1.aisvc.aksp.azure.kp.org
+      type: live
+      clientMaxBodySize: 300m
+    - host: dr-aiasstsvc-bff-1.aisvc.aksp.azure.kp.org
+      type: test
+      clientMaxBodySize: 300m
+
+lifecycle:
+  preStop:
+    exec:
+      command: ["/bin/sh", "-c", "sleep 10"]
+
+podDisruptionBudget:
+  # Must use only minAvailable, NO maxUnavailable
+  # Default Value: 0%, Accepted Values: 0-100% OR Integer value of 1 or more. If using Integer value, this value MUST be LESS THAN replicaCount, otherwise value is set to minAvailable: 0%
+  minAvailable: 50%
+
+hpa:
+  enabled: true
+  max: 6
+  memory: 70
+
+
+nameOverride: ""
+fullnameOverride: ""
+nodeSelector: {}
+tolerations: []
+affinity: {}

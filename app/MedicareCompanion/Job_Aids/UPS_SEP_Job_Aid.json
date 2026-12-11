@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "U-P-S SEP Job Aid",
+    "description": "Reference card for three Medicare Special Enrollment Periods (U-SEP, P-SEP, S-SEP). Each record covers one SEP: its attestation code(s), who is and is not eligible, when they are eligible, the effective date, how to verify, whether an EF attestation exists, and notes. Use alongside the U-P-S SEP Decision Tree for step-by-step eligibility determination.",
+    "election_codes": [
+      "U-SEP",
+      "P-SEP",
+      "S-SEP"
+    ],
+    "fields": {
+      "election_code": "The SEP this record describes (U-SEP, P-SEP, S-SEP).",
+      "attestation_codes": "Attestation code(s) that map to this SEP.",
+      "who_is_eligible": "Which members qualify for this SEP.",
+      "when_eligible": "The timeframe in which the SEP may be used.",
+      "effective_date": "Resulting effective date.",
+      "how_to_verify_eligibility": "How to verify eligibility (MARx, etc.).",
+      "who_is_not_eligible": "Which members do NOT qualify.",
+      "ef_attestation": "Whether an enrollment-form attestation applies.",
+      "notes": "Additional notes and exceptions."
+    }
+  },
+  "seps": [
+    {
+      "election_code": "U-SEP",
+      "attestation_codes": "MCD for changes in Medicaid NLS for changes in LIS",
+      "who_is_eligible": "Members who have gained, lost, or have had a change in the level of Medicaid or LIS they receive within the last 3 months.",
+      "when_eligible": "Eligible within 3 months of the gain, loss, or change in Medicaid/LIS. Full months are counted from the 1st of the month. If change occurs after 1st, member gets the rest of that month plus the following 3 full months. Within 3 full months of any of the changes listed above • Full months are counted from the 1st of a month • If change occurs after the 1st, member gets the rest of that month plus the following 3 full months to qualify for this SEP",
+      "effective_date": "Routine - 1 st of the month following receipt date.",
+      "how_to_verify_eligibility": "1) If your attestation code is MCD - Member's attestation without a date is acceptable. If date is provided, date needs to be within the last 3 months. 2) If your attestation code is NLS - Confirm MARx for any Medicaid/LIS changes within the last 3 months. Member’s attestation is ONLY acceptable for attestation code MCD.",
+      "who_is_not_eligible": "Members who do not meet the specifications listed above. Changes in aid for State Pharmacy Assistance Programs (SPAPs) do not make someone eligible to use this SEP",
+      "ef_attestation": "Yes",
+      "notes": "Gain, Loss, or Change in Dual/LIS Eligible Status?: Yes Gain, Loss, or Change in last 3 months?: Yes Member Still Dual/LIS Eligible?: Yes U-SEP Eligible?: Member is eligible for U-SEP. Gain, Loss, or Change in Dual/LIS Eligible Status?: Yes Gain, Loss, or Change in last 3 months?: Yes Member Still Dual/LIS Eligible?: No U-SEP Eligible?: Yes, change in Dual/LIS eligibility occurred w/in last 3 months Gain, Loss, or Change in Dual/LIS Eligible Status?: Yes Gain, Loss, or Change in last 3 months?: No Member Still Dual/LIS Eligible?: Yes U-SEP Eligible?: No, Dual/LIS eligibility changes must be w/in last 3 months. Gain, Loss, or Change in Dual/LIS Eligible Status?: Yes Gain, Loss, or Change in last 3 months?: No Member Still Dual/LIS Eligible?: No U-SEP Eligible?: No, Dual/LIS eligibility changes must be w/in last 3 months; find another SEP Gain, Loss, or Change in Dual/LIS Eligible Status?: No Gain, Loss, or Change in last 3 months?: N/A Member Still Dual/LIS Eligible?: N/A U-SEP Eligible?: No, U-SEP needs change in Dual/LIS eligibility; find another SEP."
+    },
+    {
+      "election_code": "P-SEP",
+      "attestation_codes": "INT for Integrated Care",
+      "who_is_eligible": "SEP ONLY for CA and HI regions. Full-benefit dually eligible members enrolling in one of KP’s qualifying fully integrated dual eligible special needs plans (FIDE SNP). Full-benefit dually eligible members (QMB+, SLMB+, FBDE)* enrolling in a fully integrated dual eligible special needs plan (FIDE SNP), highly integrated dual eligible special needs plan (HIDE SNP), or an applicable integrated plan (AIP). Qualifying plans at KP include: • CA: Contract H8794 – All PBPs • HI: Contract H2704 – All PBPs *Full-benefit dually eligible individuals include qualified Medicare beneficiaries with full Medicaid (QMB+), specified low-income Medicare beneficiaries with full Medicaid (SLMB+), full-benefit dually eligible individuals (FBDE).",
+      "when_eligible": "Eligible as long as they meet the qualifications listed above. They are allowed to use this SEP to change plans up to once per month.",
+      "effective_date": "Routine - 1 st of the month following receipt date.",
+      "how_to_verify_eligibility": "1) Verify member wants to enroll in one of KP’s qualifying plans. 2) Verify in DHCS and MARx that the member has a full benefit dual status.",
+      "who_is_not_eligible": "Members who are not full benefit duals or those who are enrolling on a non-qualifying KP Medicare SNP plan.",
+      "ef_attestation": "No",
+      "notes": ""
+    },
+    {
+      "election_code": "S-SEP",
+      "attestation_codes": "SNP for Loss of SNP",
+      "who_is_eligible": "Members who have recently been termed from a SNP product for Loss of SNP, or who are currently in KP SNP tracking. • Members termed from SNP from reasons other than Loss of SNP do not qualify for this SEP. Members entitled to Medicare who have recently been termed from a SNP product for “Loss of SNP”, or who are currently in KP SNP tracking.",
+      "when_eligible": "Eligible to use within 3 months of being termed for Loss of SNP or while in SNP tracking Within 3 months of being termed for “Loss of SNP”. OR While in SNP tracking. Examples: • For Loss of SNP on 01/01, the 3 full month window is: 01/01 - 03/31 Jan + Feb + Mar • For Loss of SNP on 01/02, the 3 full month window is: 01/02 - 04/30 Jan + Feb + Mar + Apr",
+      "effective_date": "Routine - 1 st of the month following receipt date.",
+      "how_to_verify_eligibility": "Members attestation needs to be confirmed in MARx and MP for being termed from plan within the last 3 months for Loss of SNP. If verified, member is eligible. If member termed from KP SNP with “Loss of SNP” as the term reason, confirm that it’s within the last 3 months. OR Member is currently in SNP tracking. OR If member attestation is confirmed in MARx and MP for being termed from plan within the last 3 months for Loss of SNP. If verified, member is eligible.",
+      "who_is_not_eligible": "Members who do not meet the specifications listed above. Members termed from SNP from reasons other than “Loss of SNP” do not qualify for this SEP.",
+      "ef_attestation": "Yes",
+      "notes": ""
+    }
+  ]
+}

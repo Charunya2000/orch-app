@@ -1,0 +1,167 @@
+MARx/ OEC Attestation Code,Election Period,"SEP Reason 
+(MP Drop-down)","SEP Reason Code 
+(PEP Drop-down)",SEP Reason Code                  (Affiliation),Election Period and SEP Reason Code Long Description,Applicable to Enrollment,Applicable to Disenrollment,how it appears on the paper EF?,heirarchy tier,timeframe to use SEP
+12G,S - SEP - Special Enrlmt Period,SEP65,33 - BENES AGE 65 (SEP65),33 - BENES AGE 65 (SEP65),"Beneficiaries age 65 (SEP65). If the 
+individual using the SEP65 is disenrolling 
+from an MA-PD Plan, he or she may 
+use this Part D SEP to enroll in a PDP 
+Plan. This SEP must be used at the same 
+time the SEP65 is used",No,Yes,n/a,tier 3,"Beneficiaries age 65 (SEP65). If the 
+individual using the SEP65 is disenrolling 
+from an MA-PD Plan, he or she may 
+use this Part D SEP to enroll in a PDP 
+Plan. This SEP must be used at the same 
+time the SEP65 is used"
+5ST,R - Five Star,N/A,N/A,N/A,I am enrolling in a 5-star Medicare plan,Yes,No,n/a,tier 3,one time from December 8 through November 30 of the following year
+AEP,A - AEP,N/A,N/A,N/A,"During the AEP from October 15 through December 7 of every year, MA eligible individuals may enroll in or disenroll from an MA plan. The last 
+enrollment request made, determined by the application date, will be the enrollment request that
+takes effect",Yes,Yes,n/a,tier 4,begins 10/15 and ends 12/07 of every year
+CRE** for 6012s only,S - SEP - Special Enrlmt Period,Misinform Creditable Status,90 - MISINFORM CREDITABLE STATUS,90 - MISINFORM CREDITABLE STATUS,"CMS determined that the beneficiary was not adequately informed of the creditable status of drug coverage provided by a Plan required to give such notice, or a loss of creditable coverage. Permits enrollment in MA-PD or PDP
+only. (Different from marketing mis-representation)",Yes,No,n/a,tier 3,CMS initiated
+CSN,S - SEP - Special Enrlmt Period,Chronic Care C-SNP,30 - CHRONIC CARE C-SNP,30 - CHRONIC CARE C-SNP,Enrollment into a C-SNP and for individuals found ineligible for a C- SNP.  ,Yes,Yes,n/a,tier 3,TBD
+CSP                                               *Valid only for MA  PBPs,S - SEP - Special Enrlmt Period,MA for A/B Except Cond Enroll,42 - MA FOR A/B EXCEPT COND ENROLL,42 - MA FOR A/B EXCEPT COND ENROLL,"SEP begins on submission of the 
+application for premium-Part A and 
+B, or Part B only, and continues for the first 
+2 months from the premium Part A 
+and/or Part B entitlement date.                   **If you see values P, M C, E & H, these are identified as Part A/B Exceptional Condition SEPs",Yes,No,I signed up for Part A (Hospital Insurance) or Part B (Medical Insurance) during a Special Enrollment Period I qualified for because of an exceptional circumstance. I want to join a Medicare Advantage Plan (with or without drug coverage).,tier 3,"SEP begins on submission of the 
+application for premium-Part A and 
+B, or Part B only, and continues for the first 
+2 months from the premium Part A 
+and/or Part B entitlement date.                                                                                                                                                                 **If you see values P, M C, E & H, these are identified as Part A/B Exceptional Condition SEPs"
+DEP,Q,N/A,N/A,N/A,"o “I have Medicare and Medicaid, or I get Extra Help paying for Medicare drug costs. I want to switch to a different Medicare drug plan.” This version applies when the beneficiary is moving from a standalone PDP into another standalone PDP.                                               and                                                                                                                                           o “I have Medicare and Medicaid, or I get Extra Help paying for Medicare drug coverage. I want to drop my Medicare Advantage Plan with drug coverage and return to Original Medicare and join a separate Medicare drug plan.” This version applies when the beneficiary is moving from an MA-PD plan into a standalone PDP.",,,"o “I have Medicare and Medicaid, or I get Extra Help paying for Medicare drug costs. I want to switch to a different Medicare drug plan.” This version applies when the beneficiary is moving from a standalone PDP into another standalone PDP.                                    and                                                                                                                                           o “I have Medicare and Medicaid, or I get Extra Help paying for Medicare drug coverage. I want to drop my Medicare Advantage Plan with drug coverage and return to Original Medicare and join a separate Medicare drug plan.” This version applies when the beneficiary is moving from an MA-PD plan into a standalone PDP.",tier 3,"SEP begins on submission of the 
+application for premium-Part A or 
+Part B, and continues for the first 2 months 
+of enrollment in premium Part A or 
+Part B. (MA-PD, PDP, COST Drug)              **If you see values P, M C, E & H, these are identified as Part A/B Exceptional Condition SEPs"
+DIF,U-SEP - LIS/SNP/Dual Eligible,N/A,N/A,N/A,I was enrolled in a plan by Medicare (or my state) and I want to choose a different plan.,Yes,Yes,I was enrolled in a plan by Medicare (or my state) and I want to choose a different plan. My enrollment in that plan started on (insert date),tier 3,within three (3) months of the effective date of coverage for the current plan OR the notification of coverage for the current plan (whichever is later).
+"DSP
+*Valid only for MAPD PBPs",S - SEP - Special Enrlmt Period,PT D A/B Except Cond Enroll,43 - PT D A/B EXCEPT COND ENROLL,43 - PT D A/B EXCEPT COND ENROLL,"SEP begins on submission of the 
+application for premium-Part A or 
+Part B, and continues for the first 2 months 
+of enrollment in premium Part A or 
+Part B. (MA-PD, PDP, COST Drug)              **If you see values P, M C, E & H, these are identified as Part A/B Exceptional Condition SEPs",Yes,No,I signed up for Part A (Hospital Insurance) or Part B (Medical Insurance) during a Special Enrollment Period I qualified for because of an exceptional circumstance. I want to join a Medicare Advantage Plan (with or without drug coverage).,tier 3,"SEP begins on submission of the 
+application for premium-Part A or 
+Part B, and continues for the first 2 months 
+of enrollment in premium Part A or 
+Part B. (MA-PD, PDP, COST Drug)                                                                                                                                                             **If you see values P, M C, E & H, these are identified as Part A/B Exceptional Condition SEPs"
+DST,S - SEP - Special Enrlmt Period,Disaster Emergency (DST),01 - GOVT EMERGENCY OR DISASTER,01 - GOVT EMERGENCY OR DISASTER,"Government entity-declared disaster or
+other emergency.  SEP will apply to individuals affected by a government declared emergency who were unable to make an election or disenrollment request during another valid election period due to the declared emergency.",Yes,Yes,n/a,tier 3,
+EOC,S - SEP - Special Enrlmt Period,Contract Change,12 - TERM/CNTRCT MOD MUTUAL CONSENT,12 - TERM/CNTRCT MOD MUTUAL CONSENT,"Plan initiated terminations/contract modifications by mutual consent. Includes contract non-renewals, Plan service area reductions,term/mod of contract by mutual consent.",Yes,Yes,"My Plan is ending its contract with Medicare, or Medicare is ending its contract with my plan.",tier 3,TBD
+EXC** for 6012s only,S - SEP - Special Enrlmt Period,Other Exc Circ - Market MisRep,96 - OTHER EXC CIRC-MARKET MISREP,96 - OTHER EXC CIRC-MARKET MISREP,"Other exceptional circumstance SEP 
+specific to marketing misrepresentation 
+established by CMS on a case-by-case 
+basis where the enrollment or 
+disenrollment in an MA Plan or PDP was 
+based on misleading or incorrect 
+information provided by a Plan 
+representative or SHIP, or enrollment 
+in a Plan without knowledge or consent 
+of the beneficiary.",Yes,No,n/a,tier 3,CMS initiated
+HLP,L - Continuous LIS or Medicaid Status SEP,N/A,N/A,N/A,"I have both Medicare and Medicaid, my state helps pay for my Medicare premiums, or I get Extra Help 
+paying my Medicare drug coverage.",Yes,Yes,"I have both Medicare and Medicaid (or my state helps pay for my Medicare premiums) or I get Extra Help paying for my Medicare prescription drug coverage, but I haven't had a change.",tier 3,TBD
+ICE,I - ICEP,N/A,N/A,N/A,"I already have Hospital (Part A) and recently signed up for Medical (Part B). I want to join a Medicare 
+Advantage Plan.",Yes,No,I am new to Medicare,Tier 1,"begins three months prior to the date an individual has both Medicare Part A and Part B for the first time
+
+It ends either on: 
+1.	The last day of the second month after the month in which they are first entitled to Part A and enrolled in Part B; or 
+2.	The last day of their Part B IEP, whichever is later. "
+"IEP
+*Valid only for MA-Only PBPs",S - SEP - Special Enrlmt Period,MA ADD PART D IEP,41 - MA ADD PART D IEP,41 - MA ADD PART D IEP,"Individuals eligible for an additional Part 
+D IEP, such as an individual currently 
+entitled to Medicare due to a disability 
+and who is attaining age 65, has an MA 
+SEP to coordinate with the additional 
+Part D IEP for MA only enrollment or 
+MA/ MA-PD disenrollment.",Yes,Yes,n/a,tier 3,"Individuals eligible for an additional Part 
+D IEP, such as an individual currently 
+entitled to Medicare due to a disability 
+and who is attaining age 65, has an MA 
+SEP to coordinate with the additional 
+Part D IEP for MA only enrollment or 
+MA/ MA-PD disenrollment."
+INC,V - SEP - Permanent Move ,N/A,N/A,N/A,I was released from jail.,Yes,No,I recently was released from incarcerarion. I was released on (insert date) ______.,tier 3,used for members who have recently been released from incarceration
+"INT *Route enrollment form to SNP unless Big Island, Northern CO, Southern CO, or NW",P-SEP  for Integrated Care,N/A,N/A,N/A,“I have Medicare and get full Medicaid benefits. I want to join or switch to a plan that coordinates coverage between my Medicare and Medicaid managed care plans (called an integrated Dual Eligible Special Needs Plan (D-SNP)),Yes,No,tbd,tier 3,"The integrated care SEP allows enrollment once per month into a FIDE SNP, HIDE SNP, or AIP for dually eligible individuals who are enrolled in or in the process of enrolling in the D-SNPs affiliated Medicaid MCO."
+LAW,S - SEP - Special Enrlmt Period,Obtained Lawful Presence (LAW),37 - LAWFULLY PRESENT,37 - LAWFULLY PRESENT,"Non-U.S. citizens who become
+lawfully present.",Yes,No,I recently obtained lawful presence status in the United States. I got this status on (insert date),tier 3,"Begins the month the lawful presence starts and ends when the individual makes an enrollment request, or two calendar months after the month the individual becomes lawfully present, whichever occurs first."
+LCC,S - SEP - Special Enrlmt Period,Creditable Coverage,22 - INVOL LOSS OF CRED CVG,22 - INVOL LOSS OF CRED CVG,"For involuntary loss of creditable
+prescription drug coverage.",Yes,Yes,I recently involuntarily list my creditable prescription drug coverage (coverage as good as Medicare). I lost my drug coverage on (insert date) _____.,tier 3,TBD
+LEC,W-SEP - EGHP,N/A,N/A,N/A,I left coverage from my employer or union (including COBRA coverage),Yes,Yes,I am leaving employer or union coverage on (insert date) _____.,tier 3,"ends two months after the month the employer or union coverage ends when:
+
+-the group coverage terminates at the end or beginning of the month, the member has two months from the group termination date to submit a KPSAapplication.                                                                                                                                             
+
+-the group coverage terminates in the middle of the month, the member receives the entire month of termination, plus an additional two months to submit a KPSA application                                                                                                                                                                                                                                                                                 **For Group Sponsored DPA Plans, members can use W-SEP to disenroll for routine only"
+LPI,S - SEP - Special Enrlmt Period,Low Performer (LPI),40 - CMS ID CONSISTENT POOR PERF,40 - CMS ID CONSISTENT POOR PERF,This SEP exists while the individual is enrolled in the low performing MA or PDP Plan. (Plan with star rating of less than 3 stars for the last 3 years.),Yes,Yes,I am in a plan that's had a star rating of less than 3 stars for the last 3 years. I want to join a plan with a star rating of 3 stars or higher.,tier 3,"Start Date
+Begins the month the receivership is effective and continues   
+
+End Date
+Until it is no longer in effect or until the enrollee makes an election, whichever occurs first."
+LT2,T - OEPI - Institutional,N/A,N/A,N/A,"I live in a long-term care facility, like a nursing home or a rehabilitation hospital.",Yes,Yes,"I am moving into, live in, or recently moved out of a Long-Term Care Facility (for example, a nursing home or long-term care facility). I moved/will move into/out of the facility on (insert date)",tier 5,ends two months after the member moves out of the facility
+LTC,T - OEPI - Institutional,N/A,N/A,N/A,"I recently moved out of a long-term care facility, like a nursing home or a rehabilitation hospital.",Yes,Yes,"I am moving into, live in, or recently moved out of a Long-Term Care Facility (for example, a nursing home or long-term care facility). I moved/will move into/out of the facility on (insert date)",tier 5,ends two months after the member moves out of the facility
+"MCD*    *Route enrollment form to SNP unless Big Island, Northern CO, Southern CO, or NW",U-SEP - LIS/SNP/Dual Eligible,N/A,N/A,N/A,"I recently had a change in my Medicaid (newly got Medicaid, had a change in my level of Medicaid, or 
+lost Medicaid).",Yes,Yes,"I recently had a change in my Extra Help paying for Medicare prescription drug coverage (newly got Extra Help, had a change in the level of Extra Help, or lost Extra Help) on (insert date)",tier 3,"within three (3) months of any of gaining, losing, or having a change in their dual or LIS eligible status, or notification of such a change, whichever is later."
+MCP,S - SEP - Special Enrlmt Period,Cost Plan Non-Renewal,28 - COST PLANS NON-RENEWALS,28 - COST PLANS NON-RENEWALS,Individuals enrolled in Cost Plans that are non-renewing their contracts.  ,Yes,No,n/a,tier 3,TBD
+MOV,V - SEP - Permanent Move ,N/A,N/A,N/A,This SEP allows individuals to enroll in a new MA or Part D plan because they have changed their permanent residence,Yes,No,I recently moved outside of the service area for my current plan or I recently moved and this plan is a new option for me. I moved on (insert date),tier 3,"	
+The date of the change in permanent residence; or
+
+The month before the change in permanent residence, for an individual who notifies the Plan in advance of the change; or  
+
+When the individual is being disenrolled because they have been out of the service area for over six months and the plan has not been able to confirm the residency status of the individual. 
+
+The effective date will be routine to receipt date unless it is before the move date unless member requests a future date.
+
+The member can select up to three months in the future. 
+
+During AEP: the EF year is not necessarily the requested effective date. Contact TL/TM for questions. "
+"MRD
+*Valid only for MAPD PBPs",F - 2nd IEP for Part D,N/A,N/A,N/A,"I had Medicare prior to now, but I’m now turning 65",Yes,No,I am new to Medicare,Tier 1,"seven month period consisting of the three months immediately before, the month of their 65th birthday, and the three months after the month of their 65th  birthday"
+MYT,S - SEP - Special Enrlmt Period,Contract Change,11 - CMS TERM OF CONTRACT,11 - CMS TERM OF CONTRACT,"Termination of contract. Includes contracts term by CMS, and immediate term by CMS where CMS provides notice of term to a Plan’s members and the term may be mid- month.",Yes,Yes,n/a,tier 3,
+"NEW
+*Valid only for MAPD PBPs",E- IEP for Part D,N/A,N/A,N/A,I’m new to Medicare.,Yes,No,I am new to Medicare,Tier 1,seven month period consisting of the three month period before the month of Part D entitlement and the three months after Part D entitlement
+NLS,U-SEP - LIS/SNP/Dual Eligible,N/A,N/A,N/A,"I recently had a change in my Extra Help paying for my drug costs (newly got Extra Help, had a change in my level of Extra Help, or lost Extra Help.",Yes,Yes,"I recently had a change in my Extra Help paying for Medicare prescription drug coverage (newly got Extra Help, had a change in the level of Extra Help, or lost Extra Help) on (insert date)",tier 3,"within three (3) months of any of gaining, losing, or having a change in their dual or LIS eligible status, or notification of such a change, whichever is later."
+OEP,M - OEP,N/A,N/A,N/A,"Between 1/1-3/31:
+I’m in a Medicare Advantage Plan and want to make a change.
+Between 4/1-12/31: 
+I’m in a Medicare Advantage Plan and have had Medicare for less than 3 months. I want to make a 
+change",Yes,Yes,I am enrolled in a Medicare Advantage plan and want to make a change during the Medicare Advantage Open Enrollment Period (MA OEP).,tier 2,"Old Entitlements: Can only be used if the receipt date is 1/1 – 3/31.
+
+New Entitlements: Within 3 months of entitlement effective date (Either Part A OR B)"
+OTH** for 6012s only,S - SEP - Special Enrlmt Period,OTHER EXCEPTIONAL CIRCUMSTANCE,93 - OTHER EXCEPTIONAL CIRCUMSTANCES,93 - OTHER EXCEPTIONAL CIRCUMSTANCES,"CMS initiated, Circumstances beyond the benficiary's control that prevented him or her from submitting a timely request to enroll or disenroll from a plan during a valid election period. Includes enrollment in an MA plan or PDP based on misleading or incorrect information provided by a Plan representative or SHIP, or enrollment in a plan withouth knowledge or concent of the beneficiary. ",Yes,Yes,n/a,tier 3,CMS initiated
+PAC,S - SEP - Special Enrlmt Period,S - PACE,27 - PACE,27 - PACE,Disenroll from an MA/MAPD/PDP to enroll in PACE or PACE disenroll to enroll in MA/MAPD.,Yes,Yes,I recently left a PACE program on (insert date) ______.,tier 3,two months after the effective date of PACE disenrollment to elect an MA plan.
+PAP,S - SEP - Special Enrlmt Period,SPAP,38 - QUALIFIED / LOSE SPAP ELIG,38 - QUALIFIED / LOSE SPAP ELIG,Individuals who belong to a qualified SPAP or who lose SPAP eligibility. ,Yes,No,I belong to a pharmacy assistance program provided by my state.,tier 3,TBD
+PRE,S - SEP - Special Enrlmt Period,Part B GEP Enrollment,"34 - PART B GEP ENROLLMENT
+(Not listed in MP/PEP yet)","34 - PART B GEP ENROLLMENT
+(Not listed in MP/PEP yet)","Individuals who enroll in Part B during the Part B General Enrollment Period (GEP).  
+(MA-PD and PDP)
+Individuals who have Parts A and B for the first time are eligible for ICEP.            **Cannot be used for member with Free Part A Entitlement",Yes,No,I pay a premium for Part A and I signed up for Part B during the General Enrollment Period (January 1-March 31 each year). I want to join a Medicare Advantage Plan with drug coverage.,tier 3,TBD
+PRO** for 6012s only,S - SEP - Special Enrlmt Period,Provider Network,91 - PROVIDER NETWORK,91 - PROVIDER NETWORK,"CMS determines that changes to a plan’s provider network are significant based on the affect, or potential to affect, current plan enrollees.",Yes,Yes,,tier 3,CMS initiated
+REC,S - SEP - Special Enrlmt Period,Receivership (REC),39 - PLAN IN RECEIVERSHIP,39 - PLAN IN RECEIVERSHIP,Individuals enrolled in a Plan offered by an MA or PDP organization that is placed into receivership by a State or territorial regulatory authority.,Yes,Yes,I am in a plan that was recently taken over by the state because of financial issues. I want to switch to another plan.,tier 3,"Start Date
+Begins the month the receivership is effective   
+
+End Date
+Until it is no longer in effect or until the enrollee makes an election, whichever occurs first."
+RET,S - SEP - Special Enrlmt Period,Retro Entitlement Determinization,32 - RETRO ENTITLEMENT DETERM,32 - RETRO ENTITLEMENT DETERM,Individuals whose Medicare entitlement determination was made retroactively,Yes,No,"I'm new to Medicare, and I was notified about getting Medicare after my Part A and/or Part B coverage started.
+",tier 3,begins the month the individual receives the Medicare entitlement determination notice and continues for two months after the notice is received.
+RUS,V - SEP - Permanent Move ,N/A,N/A,N/A,I moved back to the U.S. after living outside the country. ,Yes,No,I recently returned to the Unites States after living permanently outside of the U.S. I retruned to the U.S. on (insert date) ______.,tier 3,TBD
+SAN** for 6012s only,S - SEP - Special Enrlmt Period,CMS Sanction,23 - DISENROLL DUE TO CMS SANCTION,23 - DISENROLL DUE TO CMS SANCTION,"Individuals who disenroll in
+connection with a CMS sanction.",Yes,Yes,n/a,tier 3,CMS initiated
+SLT** for 6012s only,S - SEP - Special Enrlmt Period,Materials in Accessible format (ACC),21 - ACCESSIBLE FRMT RECEIPT DELAY,21 - ACCESSIBLE FRMT RECEIPT DELAY,CMS determines SEP for providing individuals who requested materials in accessible formats equal time to make enrollment decisions.,Yes,Yes,n/a,tier 3,"Individual SEP eligibility date criteria include:
+
+The SEP begins at the end of the election period during which the individual was seeking to make an election.
+
+The SEP length and the effective date are dependent upon the situation, at least as long as the time it took for the accessible materials to be provided to the member.
+
+SEP begins at the end of the election period during which the individual was originally seeking to make an election."
+"SNP*    *Route enrollment form to SNP unless Big Island, Northern CO, Southern CO, or NW",S - SEP - Special Enrlmt Period,SNP,35 - LOSS OF SNP,35 - LOSS OF SNP,Individuals enrolled in a SNP who are no longer eligible for the SNP because they no longer meet the specific special needs status.,Yes,No,I was enrolled in a Special Needs Plan (SNP) but I have lost the special needs qualification required to be in that plan. I was disenrolled from the SNP on (insert date),tier 3,TBD
+VIO** for 6012s only,S - SEP - Special Enrlmt Period,Contract Violation,92 - CONTRACT VIOLATION,92 - CONTRACT VIOLATION,CMS determined the individual is able to demonstrate to CMS that the MA/MA-PD/PDP organization of which he/she is a member substantially violated a material provision of its contract.,Yes,Yes,n/a,tier 3,"begins once CMS determines a violation has occurred. The length of the SEP depends on whether the individual:
+
+immediately elects a new MA plan upon disenrollment from the original MA plan. The member’s SEP starts during the last month of enrollment in the plan, and the effective date of the new plan is the month after receipt of the enrollment form. 
+
+initially elects Original Medicare before choosing a new MA plan. When the member elects Original Medicare, the member is given an additional 90 days from the effective date of the disenrollment from the MA plan to elect a new MA Plan."
+DIR** for 6012s only                        *** only valid for receipt dates from 1/1/26  thur 12/31/26 only,S - SEP - Special Enrlmt Period,Provider Directory,97 - PROVIDER DIRECTORY,N/A,"CMS determines if individual will be able to make a new MA (MA-only or MA-PD) plan 
+election, disenroll from their current MA plan to return to Original Medicare or make a Part D plan election to return to Original Medicare with Part D coverage.",Yes,Yes,n/a,tier 3,"SEP is available for 3 months after the effective date of the MA plan election. Eligible 
+individuals must have previously made a 2026 election through MPF using any available 
+election period, including the 2026 Annual Election Period (AEP). To utilize this SEP, 
+beneficiaries must call 1-800-MEDICARE so a customer service representative can confirm the 
+enrollment occurred directly through Medicare Plan Finder and then process the enrollment 
+change."
+CDC,S - SEP - Special Enrlmt Period,N/A,N/A,24 - PART D DISENR FOR OTHER CRED CVG,"This SEP allows an individual who is enrolled in a Part D plan to disenroll from a Part D Plan (PDP, MAPD) to enroll in or maintain other creditable drug coverage. May disenroll from MAPD by enrolling in MA-only Plan.",Yes,Yes,n/a,tier 3,SEP begins upon the individual's disenrollment from the part d plan and ends the first day of the month following the month in which a disenrollment request is received by the plan.

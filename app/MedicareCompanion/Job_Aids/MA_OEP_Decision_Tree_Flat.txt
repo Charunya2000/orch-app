@@ -1,0 +1,245 @@
+MA OEP ELIGIBILITY — FLATTENED DECISION PATHS
+============================================================
+
+Each rule below is one complete, independent path from start to a final result. Read a rule top to bottom: every bracketed [YES]/[NO] condition must ALL be true for that rule's outcome to apply. Find the single rule whose conditions all match the member; its RESULT is the answer. You do not need to follow node IDs or jump around — each rule already contains the full chain of reasoning.
+
+Contract Directory note: any condition marked (via MA Contract Directory) is resolved by taking the member's current plan contract number from MARx and looking it up in MA_Contract_Directory.json. Highlight 'green' => YES; 'red' or not listed => NO.
+
+ELIGIBLE FOR MA OEP
+-------------------
+Rule 2  =>  RESULT: ELIGIBLE — Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does MARx show the member is currently enrolled on a contract
+   4. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   5. [YES] Has MA OEP been used within the current calendar year
+   6. [YES] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   7. [YES] Will the member receive a Routine Effective Date
+
+Rule 5  =>  RESULT: ELIGIBLE — Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does MARx show the member is currently enrolled on a contract
+   4. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   5. [NO] Has MA OEP been used within the current calendar year
+   6. [YES] Will the member receive a Routine Effective Date
+
+Rule 9  =>  RESULT: ELIGIBLE — Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [YES] Was IEP/ICEP used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [YES] Has MA OEP been used within the current calendar year
+   9. [YES] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   10. [YES] Will the member receive a Routine Effective Date
+
+Rule 12  =>  RESULT: ELIGIBLE — Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [YES] Was IEP/ICEP used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [NO] Has MA OEP been used within the current calendar year
+   9. [YES] Will the member receive a Routine Effective Date
+
+Rule 16  =>  RESULT: ELIGIBLE — Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [YES] Could IEP/ICEP have been used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [YES] Has MA OEP been used within the current calendar year
+   9. [YES] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   10. [YES] Will the member receive a Routine Effective Date
+
+Rule 19  =>  RESULT: ELIGIBLE — Member is eligible to use MA OEP to enroll on an MA-Only or MAPD Plan.
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [YES] Could IEP/ICEP have been used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [NO] Has MA OEP been used within the current calendar year
+   9. [YES] Will the member receive a Routine Effective Date
+
+NOT ELIGIBLE FOR MA OEP
+-----------------------
+Rule 1  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [YES] Is the member eligible for a Tier 1 Election Period
+   -> Why / next step: Use Tier 1 instead of MA OEP
+
+Rule 3  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does MARx show the member is currently enrolled on a contract
+   4. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   5. [YES] Has MA OEP been used within the current calendar year
+   6. [YES] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   7. [NO] Will the member receive a Routine Effective Date
+   -> Why / next step: MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.
+
+Rule 4  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does MARx show the member is currently enrolled on a contract
+   4. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   5. [YES] Has MA OEP been used within the current calendar year
+   6. [NO] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   -> Why / next step: Member cannot use MA OEP again this year. Find another SEP that is valid.
+
+Rule 6  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does MARx show the member is currently enrolled on a contract
+   4. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   5. [NO] Has MA OEP been used within the current calendar year
+   6. [NO] Will the member receive a Routine Effective Date
+   -> Why / next step: MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.
+
+Rule 7  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does MARx show the member is currently enrolled on a contract
+   4. [NO] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   -> Why / next step: Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid.
+
+Rule 8  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [YES] Does the receipt date fall between January 1 – March 31
+   3. [NO] Does MARx show the member is currently enrolled on a contract
+   -> Why / next step: Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid.
+
+Rule 10  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [YES] Was IEP/ICEP used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [YES] Has MA OEP been used within the current calendar year
+   9. [YES] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   10. [NO] Will the member receive a Routine Effective Date
+   -> Why / next step: MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.
+
+Rule 11  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [YES] Was IEP/ICEP used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [YES] Has MA OEP been used within the current calendar year
+   9. [NO] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   -> Why / next step: Member cannot use MA OEP again this year. Find another SEP that is valid.
+
+Rule 13  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [YES] Was IEP/ICEP used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [NO] Has MA OEP been used within the current calendar year
+   9. [NO] Will the member receive a Routine Effective Date
+   -> Why / next step: MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.
+
+Rule 14  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [YES] Was IEP/ICEP used to enroll member in the current plan
+   7. [NO] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   -> Why / next step: Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid.
+
+Rule 15  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [YES] Is the member currently enrolled on a KP contract
+   6. [NO] Was IEP/ICEP used to enroll member in the current plan
+   -> Why / next step: Member is not eligible for MA OEP. Find another SEP that is valid.
+
+Rule 17  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [YES] Could IEP/ICEP have been used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [YES] Has MA OEP been used within the current calendar year
+   9. [YES] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   10. [NO] Will the member receive a Routine Effective Date
+   -> Why / next step: MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.
+
+Rule 18  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [YES] Could IEP/ICEP have been used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [YES] Has MA OEP been used within the current calendar year
+   9. [NO] Has MA OEP been used within the current calendar month? (If MA OEP has been used within the current calendar month based on receipt date of Enrollment Form, answer YES)
+   -> Why / next step: Member cannot use MA OEP again this year. Find another SEP that is valid.
+
+Rule 20  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [YES] Could IEP/ICEP have been used to enroll member in the current plan
+   7. [YES] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   8. [NO] Has MA OEP been used within the current calendar year
+   9. [NO] Will the member receive a Routine Effective Date
+   -> Why / next step: MA OEP can only be used with a routine effective date. Consider Group SEP or Permanent Move. If Tier 3 is not available, and member requested 01/01, consider AEP.
+
+Rule 21  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [YES] Could IEP/ICEP have been used to enroll member in the current plan
+   7. [NO] Reference the MA Contract Directory published in the Training Hub. Is the member’s current plan highlighted in green  (via MA Contract Directory)
+   -> Why / next step: Member is not enrolled on an eligible Medicare Advantage Plan. Find another SEP that is valid.
+
+Rule 22  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [YES] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   5. [NO] Is the member currently enrolled on a KP contract
+   6. [NO] Could IEP/ICEP have been used to enroll member in the current plan
+   -> Why / next step: Member is not eligible for MA OEP. Find another SEP that is valid.
+
+Rule 23  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [YES] Does the member have both A and B entitlements
+   4. [NO] Was the enrollment form received within 3 months since member gained entitlements to Part A or Part B? (3 months begins at the start of entitlements)
+   -> Why / next step: Member must be within one of the MA OEP Election Period Timelines. Find another valid SEP.
+
+Rule 24  =>  RESULT: NOT ELIGIBLE — Member is not eligible for MA OEP
+   1. [NO] Is the member eligible for a Tier 1 Election Period
+   2. [NO] Does the receipt date fall between January 1 – March 31
+   3. [NO] Does the member have both A and B entitlements
+   -> Why / next step: Member must be within one of the MA OEP Election Period Timelines. Member must be enrolled in parts A & B to use MA OEP for a new entitlement. Find another valid SEP.
+
+Total distinct paths: 24

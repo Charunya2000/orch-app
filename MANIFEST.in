@@ -1,0 +1,11 @@
+include requirements.txt
+include run.py
+include manage.py
+
+# Medicare Companion Election-Period job aids: generated JSON/flat-text
+# artifacts, the pure-Python recalc engine (ep_tool_poc.py), the source
+# workbook it loads, and the PBP lookup table. These are DATA/loose files
+# (not importable modules) that the runtime reads at request time, so they
+# must be shipped explicitly into the sdist. Scoped to this folder to avoid
+# bundling the large content dumps that sit elsewhere under MedicareCompanion.
+recursive-include app/MedicareCompanion/Job_Aids *.json *.txt *.csv *.xlsm *.py
